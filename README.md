@@ -1,6 +1,5 @@
 # An Analysis of Factors Limiting Minority-Class Performance in Sentiment and Topic Classification of Vietnamese Student Feedback (UIT-VSFC)
 
-**Vu Cong Minh\*, Bui Manh Duc** (\* corresponding author)
 
 Status: **under review, TNU Journal of Science and Technology** (manuscript #17621, revision).
 
@@ -107,4 +106,3 @@ Per-run predictions are distributed as a GitHub Release asset: **`predictions_al
 
 - Code: MIT License (`LICENSE`).
 - UIT-VSFC remains under its own terms and is not included.
-- Please cite the paper (see `CITATION.cff`): Vu Cong Minh, Bui Manh Duc. *An Analysis of Factors Limiting Minority-Class Performance in Sentiment and Topic Classification of Vietnamese Student Feedback (UIT-VSFC)*. TNU Journal of Science and Technology, under review (manuscript #17621).
