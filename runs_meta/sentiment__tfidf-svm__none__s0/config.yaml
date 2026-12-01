@@ -1,0 +1,7 @@
+run_name: sentiment__tfidf-svm__none__s0
+task: sentiment
+model: tfidf-svm
+loss: none
+seed: 0
+note: Baseline cổ điển. Siêu tham số giữ mặc định sklearn, không tinh chỉnh theo dev
+  (mục 12.3).

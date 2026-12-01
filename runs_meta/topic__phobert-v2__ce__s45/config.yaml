@@ -1,0 +1,46 @@
+run_name: topic__phobert-v2__ce__s45
+arch: topic
+model_name: phobert-v2
+pretrained_name: vinai/phobert-base-v2
+use_segmentation: true
+loss: ce
+seed: 45
+learning_rate: 2.0e-05
+max_length: 256
+debug: false
+preprocess:
+  lowercase: true
+  max_length: 256
+train:
+  batch_size: 16
+  eval_batch_size: 32
+  num_epochs: 10
+  learning_rate: 2.0e-05
+  weight_decay: 0.01
+  warmup_ratio: 0.1
+  max_grad_norm: 1.0
+  patience: 3
+  seed: 42
+  fp16: true
+  num_workers: 0
+  resume: true
+  keep_ckpt: best
+loss_params:
+  focal_gamma: 2.0
+  cb_beta: 0.9999
+labels:
+  sentiment:
+  - Tiêu cực
+  - Trung lập
+  - Tích cực
+  topic:
+  - Giảng viên
+  - Chương trình đào tạo - môn học
+  - Cơ sở vật chất
+  - Khác
+num_labels:
+  sentiment: 3
+  topic: 4
+dropout: 0.2
+init_source: vinai/phobert-base-v2
+config_hash: 3f39a1f2e4d3

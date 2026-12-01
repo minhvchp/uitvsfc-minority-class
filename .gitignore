@@ -1,0 +1,15 @@
+/data/
+/checkpoints/
+/runs/
+/audit/
+/_backup/
+.venv*/
+__pycache__/
+*.pyc
+*.safetensors
+*.bin
+*.pt
+*.zip
+.env
+.vscode/
+.release_manifest.json

@@ -1,0 +1,78 @@
+# Cấu hình mặc định cho pipeline. Mỗi lần đổi tham số quan trọng (max_length,
+# kiến trúc model, hyperparameter) hãy đặt experiment_name khác để không ghi
+# đè checkpoint của phiên bản cũ.
+
+paths:
+  raw_dir: "data/raw/UIT-VSFC"       # chứa train/dev/test/{sents.txt,sentiments.txt,topics.txt}
+  interim_dir: "data/interim"         # checkpoint sau chuẩn hoá + tách từ
+  processed_dir: "data/processed"     # checkpoint sau tokenize
+  checkpoints_dir: "checkpoints"
+  reports_dir: "reports"
+  vncorenlp_dir: "vncorenlp"          # nơi lưu model VnCoreNLP đã tải
+
+preprocess:
+  lowercase: true
+  max_length: 256                      # theo thống kê độ dài câu UIT-VSFC
+
+model:
+  pretrained_name: "vinai/phobert-base-v2"
+  arch: "multitask"                    # "multitask" (1 model 2 head) | "sentiment" | "topic"
+  dropout: 0.2
+  num_sentiment_labels: 3
+  num_topic_labels: 4
+
+# Danh sách mô hình cho Giai đoạn 1-2 (readme_v1.md mục 4.1). Thêm mô hình mới
+# chỉ cần thêm một mục ở đây. use_segmentation=true nghĩa là câu phải được
+# tách từ VnCoreNLP (seg_sentence) trước khi đưa vào tokenizer; false thì
+# dùng câu đã chuẩn hoá nhưng chưa tách từ (norm_sentence).
+models:
+  - name: "phobert-v2"
+    pretrained_name: "vinai/phobert-base-v2"
+    use_segmentation: true
+  - name: "visobert"
+    pretrained_name: "uitnlp/visobert"
+    use_segmentation: false
+  - name: "xlmr"
+    pretrained_name: "FacebookAI/xlm-roberta-base"
+    use_segmentation: false
+  # visobert-spm: cùng checkpoint uitnlp/visobert, nhưng tokenize bằng
+  # SentencePieceProcessor GỐC (sentencepiece.bpe.model, tải trực tiếp qua
+  # huggingface_hub) thay vì AutoTokenizer của transformers - vì transformers
+  # 5.20.1 tự chuyển đổi (convert_slow_tokenizer) sai cho model SentencePiece
+  # kiểu BPE không có sẵn tokenizer.json, làm tách token vụn hơn nhiều so với
+  # mô hình gốc (xem docs/PROGRESS.md, chẩn đoán tokenizer). Giữ nguyên mục
+  # "visobert" ở trên làm đối chứng (KHÔNG xoá, KHÔNG train lại).
+  - name: "visobert-spm"
+    pretrained_name: "uitnlp/visobert"
+    use_segmentation: false
+    tokenizer_backend: "sentencepiece"
+
+train:
+  experiment_name: "phobert_multitask_v1"
+  batch_size: 16
+  eval_batch_size: 32
+  num_epochs: 10
+  learning_rate: 2.0e-5              # CHỐT ở Giai đoạn 0 (2026-10-21): dev macro-F1 TB cao nhất trong {2e-5,3e-5,5e-5}, xem docs/PROGRESS.md
+  weight_decay: 0.01
+  warmup_ratio: 0.1
+  max_grad_norm: 1.0
+  patience: 3                          # early stopping theo macro-F1 trên dev
+  seed: 42
+  fp16: true                           # tự tắt nếu không có GPU
+  num_workers: 0
+  resume: true                         # tiếp tục từ last.pt nếu có
+  keep_ckpt: "best"                    # best|none|all - giữ checkpoint nào sau khi run xong (mục 7)
+
+# Tham số loss xử lý mất cân bằng lớp (readme_v1.md mục 4.2, 12.3 - không tinh chỉnh,
+# dùng đúng giá trị mặc định trong bài báo gốc của từng phương pháp).
+loss:
+  focal_gamma: 2.0
+  cb_beta: 0.9999
+
+baselines:
+  max_features: 30000
+  ngram_range: [1, 2]
+
+labels:
+  sentiment: ["Tiêu cực", "Trung lập", "Tích cực"]
+  topic: ["Giảng viên", "Chương trình đào tạo - môn học", "Cơ sở vật chất", "Khác"]

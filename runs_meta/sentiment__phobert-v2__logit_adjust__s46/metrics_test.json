@@ -1,0 +1,65 @@
+{
+  "sentiment": {
+    "accuracy": 0.9409349336702464,
+    "precision_macro": 0.8656984335630966,
+    "recall_macro": 0.8239287902940364,
+    "f1_macro": 0.8417321781057923,
+    "precision_weighted": 0.9381305138846587,
+    "recall_weighted": 0.9409349336702464,
+    "f1_weighted": 0.9389668165222299,
+    "per_class_report": {
+      "Tiêu cực": {
+        "precision": 0.9434482758620689,
+        "recall": 0.9709013484740951,
+        "f1-score": 0.9569779643231899,
+        "support": 1409.0
+      },
+      "Trung lập": {
+        "precision": 0.6946564885496184,
+        "recall": 0.5449101796407185,
+        "f1-score": 0.610738255033557,
+        "support": 167.0
+      },
+      "Tích cực": {
+        "precision": 0.9589905362776026,
+        "recall": 0.9559748427672956,
+        "f1-score": 0.9574803149606299,
+        "support": 1590.0
+      },
+      "accuracy": 0.9409349336702464,
+      "macro avg": {
+        "precision": 0.8656984335630966,
+        "recall": 0.8239287902940364,
+        "f1-score": 0.8417321781057923,
+        "support": 3166.0
+      },
+      "weighted avg": {
+        "precision": 0.9381305138846587,
+        "recall": 0.9409349336702464,
+        "f1-score": 0.9389668165222299,
+        "support": 3166.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        1368,
+        21,
+        20
+      ],
+      [
+        31,
+        91,
+        45
+      ],
+      [
+        51,
+        19,
+        1520
+      ]
+    ]
+  },
+  "tau": {
+    "sentiment": 0.0
+  },
+  "source_run": "sentiment__phobert-v2__ce__s46"
+}

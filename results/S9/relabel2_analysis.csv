@@ -1,0 +1,19 @@
+﻿scope,metric,value,n,ci95_lo,ci95_hi
+ngẫu nhiên (180),kappa_sentiment,0.6743063932448734,180,,
+ngẫu nhiên (180),raw_agree_sentiment_pct,78.33333333333333,180,,
+ngẫu nhiên (180),kappa_topic,0.7032695301767562,180,,
+ngẫu nhiên (180),raw_agree_topic_pct,80.0,180,,
+toàn phiếu (190),kappa_sentiment,0.6681222707423581,190,,
+toàn phiếu (190),raw_agree_sentiment_pct,77.89473684210526,190,,
+toàn phiếu (190),kappa_topic,0.6889961942955355,190,,
+toàn phiếu (190),raw_agree_topic_pct,78.94736842105263,190,,
+ước lượng có trọng số tầng cho test,sentiment: đồng thuận khác nhãn gốc (%),11.410348515064056,180,5.218397371582872,19.29282841795382
+ước lượng có trọng số tầng cho test,sentiment: giữ nhãn gốc (%),75.32917146643877,180,66.73850583610998,83.05133898158127
+ước lượng có trọng số tầng cho test,sentiment: bất đồng (%),13.260480018497184,180,8.311006651555127,18.935371842988616
+ước lượng có trọng số tầng cho test,topic: đồng thuận khác nhãn gốc (%),9.720725519097932,180,4.498973468098548,16.43003532219373
+ước lượng có trọng số tầng cho test,topic: giữ nhãn gốc (%),81.1331797406265,180,73.52462231470814,87.31952340843688
+ước lượng có trọng số tầng cho test,topic: bất đồng (%),9.14609474027556,180,5.458138245822651,13.511926143377961
+10 câu lặp (đợt 2 vs đợt 1),A sentiment giống đợt 1,8.0,10,,
+10 câu lặp (đợt 2 vs đợt 1),A topic giống đợt 1,7.0,10,,
+10 câu lặp (đợt 2 vs đợt 1),B sentiment giống đợt 1,6.0,10,,
+10 câu lặp (đợt 2 vs đợt 1),B topic giống đợt 1,9.0,10,,

@@ -1,0 +1,15 @@
+﻿queue,run_name,exists,dup_of_earlier_queue,status,code_hash,config_hash,best_epoch_history,best_epoch_index,duration_min,start_time,end_time,gpu,has_test_metrics,has_pred_test,ok
+Q4,sentiment__phobert-v2__ce__s42__hw3090,True,False,finished,1d71ffefb5,ba9ec5faa7bc,2,2,5.96,2026-11-29T06:03:13.018040+00:00,2026-11-29T06:09:10.315594+00:00,NVIDIA GeForce RTX 3090,True,True,True
+Q4,sentiment__phobert-v2__ce__s43__hw3090,True,False,finished,1d71ffefb5,d52f57760450,7,7,10.54,2026-11-29T06:09:16.071188+00:00,2026-11-29T06:19:48.227012+00:00,NVIDIA GeForce RTX 3090,True,True,True
+Q4,sentiment__phobert-v2__ce__s44__hw3090,True,False,finished,1d71ffefb5,af94613672eb,5,5,8.42,2026-11-29T06:19:53.284189+00:00,2026-11-29T06:28:18.660800+00:00,NVIDIA GeForce RTX 3090,True,True,True
+Q4,topic__phobert-v2__ce__s42__hw3090,True,False,finished,1d71ffefb5,94f4b5284d9b,3,3,6.38,2026-11-29T06:28:23.623562+00:00,2026-11-29T06:34:46.143113+00:00,NVIDIA GeForce RTX 3090,True,True,True
+Q4,topic__phobert-v2__ce__s43__hw3090,True,False,finished,1d71ffefb5,238e660d8997,6,6,9.44,2026-11-29T06:34:51.216076+00:00,2026-11-29T06:44:17.588302+00:00,NVIDIA GeForce RTX 3090,True,True,True
+Q4,topic__phobert-v2__ce__s44__hw3090,True,False,finished,1d71ffefb5,19c244872e10,2,2,5.35,2026-11-29T06:44:22.675802+00:00,2026-11-29T06:49:43.839086+00:00,NVIDIA GeForce RTX 3090,True,True,True
+Q4,multitask__phobert-v2__ce__s43__hw3090,True,False,finished,1d71ffefb5,db1b08c69509,3,3,6.39,2026-11-29T06:49:48.852565+00:00,2026-11-29T06:56:12.567605+00:00,NVIDIA GeForce RTX 3090,True,True,True
+Q4,multitask__phobert-v2__ce__s44__hw3090,True,False,finished,1d71ffefb5,2768d3bf8e04,2,2,5.37,2026-11-29T06:56:17.587127+00:00,2026-11-29T07:01:39.561006+00:00,NVIDIA GeForce RTX 3090,True,True,True
+Q4,multitask__phobert-v2__focal__s42__hw3090,True,False,finished,1d71ffefb5,068366133ffa,3,3,6.4,2026-11-29T07:01:44.585320+00:00,2026-11-29T07:08:08.747848+00:00,NVIDIA GeForce RTX 3090,True,True,True
+Q4,multitask__phobert-v2__focal__s43__hw3090,True,False,finished,1d71ffefb5,c800c225bf24,3,3,6.39,2026-11-29T07:08:13.789622+00:00,2026-11-29T07:14:37.519306+00:00,NVIDIA GeForce RTX 3090,True,True,True
+Q4,multitask__phobert-v2__focal__s44__hw3090,True,False,finished,1d71ffefb5,cbd4b3e7927f,2,2,5.38,2026-11-29T07:14:42.496254+00:00,2026-11-29T07:20:05.231571+00:00,NVIDIA GeForce RTX 3090,True,True,True
+Q4,multitask__phobert-v2__cb__s42__hw3090,True,False,finished,1d71ffefb5,945610b58007,5,5,8.43,2026-11-29T07:20:10.275268+00:00,2026-11-29T07:28:36.101474+00:00,NVIDIA GeForce RTX 3090,True,True,True
+Q4,multitask__phobert-v2__cb__s43__hw3090,True,False,finished,1d71ffefb5,9a61b7a97275,6,6,9.46,2026-11-29T07:28:41.125517+00:00,2026-11-29T07:38:08.408576+00:00,NVIDIA GeForce RTX 3090,True,True,True
+Q4,multitask__phobert-v2__cb__s44__hw3090,True,False,finished,1d71ffefb5,e9d644c5cb6d,6,6,9.57,2026-11-29T07:38:13.442113+00:00,2026-11-29T07:47:47.711917+00:00,NVIDIA GeForce RTX 3090,True,True,True

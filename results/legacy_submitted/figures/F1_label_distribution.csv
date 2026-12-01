@@ -1,0 +1,22 @@
+﻿split,task,label,count,pct
+train,sentiment,Tiêu cực,5325,46.6
+train,sentiment,Trung lập,458,4.01
+train,sentiment,Tích cực,5643,49.39
+train,topic,Giảng viên,8166,71.47
+train,topic,Chương trình đào tạo - môn học,2201,19.26
+train,topic,Cơ sở vật chất,497,4.35
+train,topic,Khác,562,4.92
+dev,sentiment,Tiêu cực,705,44.54
+dev,sentiment,Trung lập,73,4.61
+dev,sentiment,Tích cực,805,50.85
+dev,topic,Giảng viên,1151,72.71
+dev,topic,Chương trình đào tạo - môn học,267,16.87
+dev,topic,Cơ sở vật chất,70,4.42
+dev,topic,Khác,95,6.0
+test,sentiment,Tiêu cực,1409,44.5
+test,sentiment,Trung lập,167,5.27
+test,sentiment,Tích cực,1590,50.22
+test,topic,Giảng viên,2290,72.33
+test,topic,Chương trình đào tạo - môn học,572,18.07
+test,topic,Cơ sở vật chất,145,4.58
+test,topic,Khác,159,5.02

@@ -1,0 +1,100 @@
+{
+  "generated_at": "2026-11-28T15:18:42.551456+00:00",
+  "runs_dir": "<PROJECT_ROOT>\\runs",
+  "code_hash": "00228e6fd5",
+  "overall_status": "CẢNH BÁO",
+  "checks": [
+    {
+      "id": 1,
+      "name": "Số câu mỗi tập khớp số liệu công bố UIT-VSFC",
+      "status": "OK",
+      "details": [
+        "Khớp: train=11426, dev=1583, test=3166."
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Số câu trùng train-dev / train-test (chính xác & chuẩn hoá mạnh)",
+      "status": "OK",
+      "details": [
+        "train_dev [exact]: 0 cặp, 0 câu trùng, 0 cặp khác nhãn.",
+        "train_dev [strong_normalized]: 30 cặp, 27 câu trùng, 1 cặp khác nhãn.",
+        "train_test [exact]: 0 cặp, 0 câu trùng, 0 cặp khác nhãn.",
+        "train_test [strong_normalized]: 49 cặp, 46 câu trùng, 2 cặp khác nhãn.",
+        "test_overlap_ids.json có 46 câu test trùng với train (dùng cho bảng T9)."
+      ]
+    },
+    {
+      "id": 3,
+      "name": "So sánh công bằng: run cùng giai đoạn chỉ khác arch/model/loss/seed",
+      "status": "OK",
+      "details": [
+        "Giai đoạn 1 (phobert-v2): 90 run, mọi tham số (ngoài arch/model/loss/seed) giống hệt nhau.",
+        "Giai đoạn 2 (visobert/xlmr): 24 run, mọi tham số (ngoài arch/model/loss/seed) giống hệt nhau.",
+        "Giai đoạn 2b (visobert-spm, tokenizer đã sửa): 12 run, mọi tham số (ngoài arch/model/loss/seed) giống hệt nhau.",
+        "Giai đoạn 1 vs Giai đoạn 2: đối chiếu multitask__phobert-v2__cb__s42 với 18 run Giai đoạn 2 - mọi tham số (ngoài model/loss/seed) giống hệt nhau.",
+        "Giai đoạn 2 vs Giai đoạn 2b: đối chiếu multitask__visobert__cb__s42 với 9 run - mọi tham số huấn luyện (ngoài model/loss/seed) giống hệt nhau.",
+        "Model registry: 'visobert' (tokenizer_backend='transformers') và 'visobert-spm' (tokenizer_backend='sentencepiece') CHỈ khác ở tokenizer_backend, mọi trường khác (pretrained_name, use_segmentation) giống hệt nhau."
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Đồng nhất phiên bản code (code_hash) trong mỗi giai đoạn",
+      "status": "CẢNH BÁO",
+      "details": [
+        "Giai đoạn 1 (phobert-v2): code_hash=7144ac7f2f ở 45 run: ['multitask__phobert-v2__cb__s42', 'multitask__phobert-v2__cb__s43', 'multitask__phobert-v2__cb__s44', 'multitask__phobert-v2__ce__s42', 'multitask__phobert-v2__ce__s43']...",
+        "Giai đoạn 1 (phobert-v2): code_hash=00228e6fd5 ở 30 run: ['multitask__phobert-v2__cb__s45', 'multitask__phobert-v2__cb__s46', 'multitask__phobert-v2__ce__s45', 'multitask__phobert-v2__ce__s46', 'multitask__phobert-v2__focal__s45']...",
+        "Giai đoạn 2 (visobert/xlmr): 18 run, cùng code_hash=fb33b008bb.",
+        "Giai đoạn 2b (visobert-spm, tokenizer đã sửa): 9 run, cùng code_hash=bd3b44b357."
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Trọng số lớp ghi trong train.log khớp giá trị tính lại từ train",
+      "status": "OK",
+      "details": [
+        "Đã đối chiếu 58 cặp (run, nhiệm vụ) weighted_ce/cb - khớp giá trị tính lại."
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Mọi run khởi tạo từ trọng số gốc trên Hugging Face",
+      "status": "OK",
+      "details": [
+        "126 run đều có init_source khớp pretrained_name đăng ký trong config.models."
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Số dòng predictions_test.csv đúng kích thước test, cùng thứ tự idx",
+      "status": "OK",
+      "details": [
+        "132 run (kể cả baseline) có predictions_test.csv đúng 3166 dòng, đúng thứ tự idx."
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Không có run _debug hay run chưa finished trong paper_assets/",
+      "status": "OK",
+      "details": [
+        "Toàn bộ 78 run_name trong paper_assets/ đều là run finished trong runs/ thật."
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Accuracy/macro-F1 tính lại từ predictions_test.csv khớp metrics_test.json",
+      "status": "OK",
+      "details": [
+        "Đã tính lại accuracy/macro-F1 cho 198 cặp (run, nhiệm vụ) (kể cả baseline, logit_adjust) - khớp metrics_test.json trong sai số 1e-6."
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Tập con train (bản sửa) chỉ gồm câu train, không chứa câu dev/test",
+      "status": "CẢNH BÁO",
+      "details": [
+        "Chưa có run nào dùng tập con train (chưa có dữ liệu)."
+      ]
+    }
+  ]
+}

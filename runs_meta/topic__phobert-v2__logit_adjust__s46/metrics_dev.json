@@ -1,0 +1,80 @@
+{
+  "topic": {
+    "accuracy": 0.8982943777637398,
+    "precision_macro": 0.8211589576709062,
+    "recall_macro": 0.8130513859693895,
+    "f1_macro": 0.816367203507149,
+    "precision_weighted": 0.8954350479734501,
+    "recall_weighted": 0.8982943777637398,
+    "f1_weighted": 0.8966273434352383,
+    "per_class_report": {
+      "Giảng viên": {
+        "precision": 0.9375,
+        "recall": 0.9513466550825369,
+        "f1-score": 0.944372574385511,
+        "support": 1151.0
+      },
+      "Chương trình đào tạo - môn học": {
+        "precision": 0.8046875,
+        "recall": 0.7715355805243446,
+        "f1-score": 0.7877629063097514,
+        "support": 267.0
+      },
+      "Cơ sở vật chất": {
+        "precision": 0.918918918918919,
+        "recall": 0.9714285714285714,
+        "f1-score": 0.9444444444444444,
+        "support": 70.0
+      },
+      "Khác": {
+        "precision": 0.6235294117647059,
+        "recall": 0.5578947368421052,
+        "f1-score": 0.5888888888888889,
+        "support": 95.0
+      },
+      "accuracy": 0.8982943777637398,
+      "macro avg": {
+        "precision": 0.8211589576709062,
+        "recall": 0.8130513859693895,
+        "f1-score": 0.816367203507149,
+        "support": 1583.0
+      },
+      "weighted avg": {
+        "precision": 0.8954350479734501,
+        "recall": 0.8982943777637398,
+        "f1-score": 0.8966273434352383,
+        "support": 1583.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        1095,
+        35,
+        3,
+        18
+      ],
+      [
+        45,
+        206,
+        2,
+        14
+      ],
+      [
+        0,
+        2,
+        68,
+        0
+      ],
+      [
+        28,
+        13,
+        1,
+        53
+      ]
+    ]
+  },
+  "tau": {
+    "topic": 0.2
+  },
+  "source_run": "topic__phobert-v2__ce__s46"
+}

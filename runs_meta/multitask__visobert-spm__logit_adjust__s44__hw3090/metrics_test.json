@@ -1,0 +1,140 @@
+{
+  "sentiment": {
+    "accuracy": 0.9257738471257106,
+    "precision_macro": 0.8228220320112731,
+    "recall_macro": 0.8169538716265663,
+    "f1_macro": 0.8196712428491386,
+    "precision_weighted": 0.9253961460403902,
+    "recall_weighted": 0.9257738471257106,
+    "f1_weighted": 0.9253896113371317,
+    "per_class_report": {
+      "Tiêu cực": {
+        "precision": 0.9278350515463918,
+        "recall": 0.9581263307310149,
+        "f1-score": 0.9427374301675978,
+        "support": 1409.0
+      },
+      "Trung lập": {
+        "precision": 0.58125,
+        "recall": 0.5568862275449101,
+        "f1-score": 0.5688073394495413,
+        "support": 167.0
+      },
+      "Tích cực": {
+        "precision": 0.9593810444874274,
+        "recall": 0.9358490566037736,
+        "f1-score": 0.9474689589302769,
+        "support": 1590.0
+      },
+      "accuracy": 0.9257738471257106,
+      "macro avg": {
+        "precision": 0.8228220320112731,
+        "recall": 0.8169538716265663,
+        "f1-score": 0.8196712428491386,
+        "support": 3166.0
+      },
+      "weighted avg": {
+        "precision": 0.9253961460403902,
+        "recall": 0.9257738471257106,
+        "f1-score": 0.9253896113371317,
+        "support": 3166.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        1350,
+        34,
+        25
+      ],
+      [
+        36,
+        93,
+        38
+      ],
+      [
+        69,
+        33,
+        1488
+      ]
+    ]
+  },
+  "topic": {
+    "accuracy": 0.8859759949463045,
+    "precision_macro": 0.7817284219867169,
+    "recall_macro": 0.8327177666573373,
+    "f1_macro": 0.8023507692347456,
+    "precision_weighted": 0.8963707922367273,
+    "recall_weighted": 0.8859759949463045,
+    "f1_weighted": 0.8900339888488183,
+    "per_class_report": {
+      "Giảng viên": {
+        "precision": 0.9531109107303878,
+        "recall": 0.9231441048034934,
+        "f1-score": 0.937888198757764,
+        "support": 2290.0
+      },
+      "Chương trình đào tạo - môn học": {
+        "precision": 0.7807017543859649,
+        "recall": 0.777972027972028,
+        "f1-score": 0.7793345008756567,
+        "support": 572.0
+      },
+      "Cơ sở vật chất": {
+        "precision": 0.912751677852349,
+        "recall": 0.9379310344827586,
+        "f1-score": 0.9251700680272109,
+        "support": 145.0
+      },
+      "Khác": {
+        "precision": 0.48034934497816595,
+        "recall": 0.6918238993710691,
+        "f1-score": 0.5670103092783505,
+        "support": 159.0
+      },
+      "accuracy": 0.8859759949463045,
+      "macro avg": {
+        "precision": 0.7817284219867169,
+        "recall": 0.8327177666573373,
+        "f1-score": 0.8023507692347456,
+        "support": 3166.0
+      },
+      "weighted avg": {
+        "precision": 0.8963707922367273,
+        "recall": 0.8859759949463045,
+        "f1-score": 0.8900339888488183,
+        "support": 3166.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        2114,
+        98,
+        5,
+        73
+      ],
+      [
+        76,
+        445,
+        5,
+        46
+      ],
+      [
+        4,
+        5,
+        136,
+        0
+      ],
+      [
+        24,
+        22,
+        3,
+        110
+      ]
+    ]
+  },
+  "tau": {
+    "sentiment": 0.5,
+    "topic": 0.4
+  },
+  "source_run": "multitask__visobert-spm__ce__s44__hw3090"
+}

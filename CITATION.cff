@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code or the relabeling data, please cite the paper below."
+title: "An Analysis of Factors Limiting Minority-Class Performance in Sentiment and Topic Classification of Vietnamese Student Feedback (UIT-VSFC) (code and data)"
+type: software
+license: MIT
+authors:
+  - family-names: "Vu"
+    given-names: "Cong Minh"
+  - family-names: "Bui"
+    given-names: "Manh Duc"
+preferred-citation:
+  type: article
+  title: "An Analysis of Factors Limiting Minority-Class Performance in Sentiment and Topic Classification of Vietnamese Student Feedback (UIT-VSFC)"
+  authors:
+    - family-names: "Vu"
+      given-names: "Cong Minh"
+    - family-names: "Bui"
+      given-names: "Manh Duc"
+  journal: "TNU Journal of Science and Technology"
+  status: "submitted"
+  year: 2026
+  notes: "Manuscript #17621 (revision), under review. Corresponding author: Vu Cong Minh."

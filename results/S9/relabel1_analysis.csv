@@ -1,0 +1,35 @@
+﻿metric,value,expected,status
+kappa_sentiment_rows,0.625069,0.6228,MISMATCH
+n_rows_complete_sentiment,122.0,121,MISMATCH
+raw_agree_sentiment_pct,77.04918,76.9,MISMATCH
+kappa_topic_rows,0.323935,0.3133,MISMATCH
+n_rows_complete_topic,122.0,121,MISMATCH
+raw_agree_topic_pct,53.278689,52.1,MISMATCH
+kappa_sentiment_unique,0.622969,0.6204,MISMATCH
+kappa_topic_unique,0.329193,0.3178,MISMATCH
+n_unique_complete,116.0,115,MISMATCH
+neutral_err_keep,9.0,9,OK
+neutral_err_consensus_diff,22.0,22,OK
+neutral_err_disagree,14.0,14,OK
+other_err_keep,6.0,5,MISMATCH
+other_err_consensus_diff,9.0,9,OK
+other_err_disagree,22.0,22,OK
+other_err_n,37.0,36,MISMATCH
+neutral_err_diff_to_positive,19.0,19,OK
+neutral_err_diff_to_negative,3.0,3,OK
+neutral_consensus_eq_model,22.0,22,OK
+neutral_consensus_n,22.0,22,OK
+other_consensus_eq_model,9.0,9,OK
+other_consensus_n,9.0,9,OK
+ctrl_neutral_keep,18.0,18,OK
+ctrl_neutral_n,20.0,20,OK
+ctrl_neutral_consensus_diff,0,,(thông tin)
+ctrl_other_keep,15.0,15,OK
+ctrl_other_n,20.0,20,OK
+ctrl_other_consensus_diff,0,,(thông tin)
+dup_both_annotators_identical,6.0,6,OK
+dup_n,6.0,6,OK
+dup_identical_and_A_eq_B,3,,(thông tin)
+rows_with_missing_label,,,(thông tin)
+n_needs_context_note_A,0,,(thông tin)
+n_needs_context_note_B,0,,(thông tin)

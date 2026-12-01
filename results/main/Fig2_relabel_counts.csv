@@ -1,0 +1,9 @@
+﻿round,bar,task,confirmed,changed,disagree,n,n_rows_in_group,expected,status
+1,"Neutral, model errors",sentiment,9,22,14,45,45,9/22/14,OK
+1,"Other, model errors",topic,6,9,22,37,37,6/9/22,OK
+1,"Neutral, controls",sentiment,18,0,2,20,20,18/0/2,OK
+1,"Other, controls",topic,15,0,5,20,20,15/0/5,OK
+2,Neutral,sentiment,26,12,16,54,54,26/12/16,OK
+2,Other,topic,16,20,15,51,51,16/20/15,OK
+2,Negative + Positive,sentiment,89,14,23,126,126,89/14/23,OK
+2,Lecturer + Training program + Facility,topic,93,15,21,129,129,93/15/21,OK

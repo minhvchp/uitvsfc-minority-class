@@ -1,0 +1,140 @@
+{
+  "sentiment": {
+    "accuracy": 0.9475679090334808,
+    "precision_macro": 0.8572171031263097,
+    "recall_macro": 0.897317862005556,
+    "f1_macro": 0.874937586617707,
+    "precision_weighted": 0.9508701567549818,
+    "recall_weighted": 0.9475679090334808,
+    "f1_weighted": 0.9488707825817303,
+    "per_class_report": {
+      "Tiêu cực": {
+        "precision": 0.9614285714285714,
+        "recall": 0.9546099290780142,
+        "f1-score": 0.9580071174377224,
+        "support": 705.0
+      },
+      "Trung lập": {
+        "precision": 0.6404494382022472,
+        "recall": 0.7808219178082192,
+        "f1-score": 0.7037037037037037,
+        "support": 73.0
+      },
+      "Tích cực": {
+        "precision": 0.9697732997481109,
+        "recall": 0.9565217391304348,
+        "f1-score": 0.9631019387116948,
+        "support": 805.0
+      },
+      "accuracy": 0.9475679090334808,
+      "macro avg": {
+        "precision": 0.8572171031263097,
+        "recall": 0.897317862005556,
+        "f1-score": 0.874937586617707,
+        "support": 1583.0
+      },
+      "weighted avg": {
+        "precision": 0.9508701567549818,
+        "recall": 0.9475679090334808,
+        "f1-score": 0.9488707825817303,
+        "support": 1583.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        673,
+        17,
+        15
+      ],
+      [
+        7,
+        57,
+        9
+      ],
+      [
+        20,
+        15,
+        770
+      ]
+    ]
+  },
+  "topic": {
+    "accuracy": 0.8970309538850284,
+    "precision_macro": 0.816463727739539,
+    "recall_macro": 0.8174145633120962,
+    "f1_macro": 0.8152488143656382,
+    "precision_weighted": 0.898900425068356,
+    "recall_weighted": 0.8970309538850284,
+    "f1_weighted": 0.8972201501389605,
+    "per_class_report": {
+      "Giảng viên": {
+        "precision": 0.9548672566371681,
+        "recall": 0.9374456993918332,
+        "f1-score": 0.9460762823323103,
+        "support": 1151.0
+      },
+      "Chương trình đào tạo - môn học": {
+        "precision": 0.74,
+        "recall": 0.8314606741573034,
+        "f1-score": 0.783068783068783,
+        "support": 267.0
+      },
+      "Cơ sở vật chất": {
+        "precision": 0.9166666666666666,
+        "recall": 0.9428571428571428,
+        "f1-score": 0.9295774647887324,
+        "support": 70.0
+      },
+      "Khác": {
+        "precision": 0.654320987654321,
+        "recall": 0.5578947368421052,
+        "f1-score": 0.6022727272727273,
+        "support": 95.0
+      },
+      "accuracy": 0.8970309538850284,
+      "macro avg": {
+        "precision": 0.816463727739539,
+        "recall": 0.8174145633120962,
+        "f1-score": 0.8152488143656382,
+        "support": 1583.0
+      },
+      "weighted avg": {
+        "precision": 0.898900425068356,
+        "recall": 0.8970309538850284,
+        "f1-score": 0.8972201501389605,
+        "support": 1583.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        1079,
+        59,
+        3,
+        10
+      ],
+      [
+        25,
+        222,
+        2,
+        18
+      ],
+      [
+        1,
+        3,
+        66,
+        0
+      ],
+      [
+        25,
+        16,
+        1,
+        53
+      ]
+    ]
+  },
+  "tau": {
+    "sentiment": 1.2,
+    "topic": 0.2
+  },
+  "source_run": "multitask__phobert-v2__ce__s45"
+}

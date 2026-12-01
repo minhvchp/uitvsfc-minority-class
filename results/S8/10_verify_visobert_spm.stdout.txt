@@ -1,0 +1,35 @@
+﻿[17:17:38] verify_visobert_spm - INFO - Đã nạp HF tokenizer + SentencePieceProcessor gốc (15000 mảnh) cho uitnlp/visobert.
+
+==============================================================================
+(a) ĐỐI CHIẾU ID: HF = SentencePiece + 1 (trừ token đặc biệt)
+==============================================================================
+  Số mảnh KHÔNG khớp quy luật HF=SP+1 (loại token đặc biệt): 0/15000
+[17:17:38] verify_visobert_spm - INFO - [OK] (a) Mọi mảnh (trừ đặc biệt) có HF_id = SP_id + 1 - 0 mảnh lệch
+
+==============================================================================
+(b) KIỂM TRA TOKENIZE + GIẢI MÃ NGƯỢC
+==============================================================================
+  'giảng viên' -> ['▁giảng', '▁viên']
+[17:17:38] verify_visobert_spm - INFO - [OK] (b.1) 'giảng viên' -> ['▁giảng','▁viên'] - ['▁giảng', '▁viên']
+  Token trung bình/câu (train, n=11426): 14.48
+[17:17:38] verify_visobert_spm - INFO - [OK] (b.2) Token TB/câu xấp xỉ 14,5 (sai số <= 0,5) - 14.48
+  Số token <unk> trong cache train (trong vùng attention_mask=1): 1/188303 (0.0005%)
+[17:17:38] verify_visobert_spm - INFO - [LỖI] (b.3) Tỷ lệ <unk> = 0% - 0.0005%
+
+  Giải mã ngược 20 câu (idx=[703, 896, 1189, 1346, 2338, 2677, 4615, 5026, 6000, 6125, 6483, 7054, 8007, 8081, 9053, 9240, 9715, 10412, 10808, 11120]):
+    [... dòng có câu văn UIT-VSFC đã được lược ...]
+[17:17:38] verify_visobert_spm - INFO - [OK] (b.4) Giải mã ngược khớp câu gốc - 20/20 khớp
+
+==============================================================================
+(c) SO SÁNH LOSS MLM: CÁCH TOKENIZE CŨ (LỖI) vs MỚI (SentencePiece gốc)
+==============================================================================
+[17:17:38] verify_visobert_spm - INFO - Đã chọn 300 câu dev (seed=12345) để kiểm MLM.
+[17:17:38] verify_visobert_spm - INFO - Đang nạp AutoModelForMaskedLM('uitnlp/visobert')... (chỉ forward, không train)
+  Cách CŨ (lỗi, transformers tự chuyển đổi): loss MLM = 6.0492 (trên 1046 token bị che)
+  Cách MỚI (SentencePiece gốc):               loss MLM = 1.4742 (trên 648 token bị che)
+  Chênh lệch: +4.5749 (cách mới thấp hơn 75.6%)
+[17:17:41] verify_visobert_spm - INFO - [OK] (c) Loss MLM cách MỚI thấp hơn RÕ RỆT cách CŨ - cũ=6.0492, mới=1.4742
+
+==============================================================================
+CÓ KIỂM TRA KHÔNG ĐẠT - XEM CHI TIẾT Ở TRÊN.
+==============================================================================

@@ -1,0 +1,1 @@
+Main paper: Table 2 = T11_main_5seed, Table 3 = T13_variance, Table 4 = T16b_scarcity_3090 (T16_scarcity = earlier RTX 4060 baseline), Figure 2 = Fig2_relabel (counts in Fig2_relabel_counts.csv), F12_scarcity = figure for Table 4. Table 1 is in legacy_submitted/tables/T1_data_stats.

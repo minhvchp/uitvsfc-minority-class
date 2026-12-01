@@ -1,0 +1,8 @@
+{
+  "time_utc": "2026-11-28T10:16:55+00:00",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.20.1",
+  "cuda": "13.0",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "threshold_pct": 0.1
+}

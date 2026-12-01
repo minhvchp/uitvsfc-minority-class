@@ -1,0 +1,7 @@
+run_name: topic__tfidf-lr__none__s0
+task: topic
+model: tfidf-lr
+loss: none
+seed: 0
+note: Baseline cổ điển. Siêu tham số giữ mặc định sklearn, không tinh chỉnh theo dev
+  (mục 12.3).

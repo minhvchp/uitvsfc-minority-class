@@ -1,0 +1,123 @@
+﻿split,row,idx,group,class,orig_sentiment,orig_topic,model_majority_pred,A_sentiment,A_topic,A_has_note,B_sentiment,B_topic,B_has_note,A_v1512_sentiment,A_v1512_topic,A_v1512_has_note
+test,1,2944,model_error,Other,Negative,Other,Lecturer,Neutral,Lecturer,False,Positive,Training program,False,Neutral,Lecturer,False
+test,2,2875,model_error,Neutral,Neutral,Training program,Positive,Neutral,Lecturer,False,Positive,Lecturer,False,Neutral,Lecturer,False
+test,3,1555,model_error,Neutral,Neutral,Lecturer,Positive,Neutral,Lecturer,False,Positive,Lecturer,False,Neutral,Lecturer,False
+test,4,626,control,Other,Negative,Other,Other,Negative,Lecturer,False,Negative,Other,False,Negative,Lecturer,False
+test,5,2065,model_error,Other,Negative,Other,Training program,Neutral,Other,False,Negative,Training program,False,Neutral,Other,False
+test,6,585,model_error,Neutral,Neutral,Training program,Negative,Positive,Other,False,Neutral,Training program,False,Positive,Other,False
+test,7,1422,model_error,Neutral,Neutral,Lecturer,Positive,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,8,2546,model_error,Other,Positive,Other,Training program,Neutral,Training program,False,Neutral,Training program,False,Neutral,Training program,False
+test,9,1624,model_error,Neutral,Neutral,Lecturer,Positive,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,10,1059,control,Neutral,Neutral,Lecturer,Neutral,Neutral,Other,False,Neutral,Training program,False,Neutral,Other,False
+test,11,2064,model_error,Other,Negative,Other,Training program,Neutral,Other,False,Neutral,Other,False,Neutral,Other,False
+test,12,2758,model_error,Other,Positive,Other,Lecturer,Positive,Other,False,Positive,Lecturer,False,Positive,Other,False
+test,13,2049,model_error,Neutral,Neutral,Training program,Negative,Neutral,Lecturer,False,Positive,Training program,False,Neutral,Lecturer,False
+test,14,441,control,Other,Positive,Other,Other,Positive,Other,False,Positive,Training program,False,Positive,Other,False
+test,15,2359,model_error,Other,Negative,Other,Lecturer,Negative,Other,False,Negative,Lecturer,False,Negative,Other,False
+test,16,1201,model_error,Neutral,Neutral,Lecturer,Positive,Positive,Lecturer,False,Neutral,Lecturer,False,Positive,Lecturer,False
+test,17,792,control,Neutral,Neutral,Training program,Neutral,Neutral,Training program,False,Negative,Training program,False,Neutral,Training program,False
+test,18,1101,model_error,Neutral,Neutral,Lecturer,Negative,Neutral,Other,False,Neutral,Training program,False,Neutral,Other,False
+test,19,496,control,Neutral,Neutral,Other,Neutral,Neutral,Lecturer,False,Neutral,Other,False,Neutral,Lecturer,False
+test,20,2954,model_error,Other,Negative,Other,Training program,Negative,Other,False,Neutral,Training program,False,Negative,Other,False
+test,21,1382,control,Neutral,Neutral,Training program,Neutral,Neutral,Facility,False,Neutral,Training program,False,Neutral,Facility,False
+test,22,734,model_error,Other,Negative,Other,Training program,Neutral,Other,False,Neutral,Other,False,Neutral,Other,False
+test,23,1802,model_error,Other,Negative,Other,Lecturer,Negative,Other,False,Neutral,Other,False,Negative,Other,False
+test,24,238,model_error,Other,Negative,Other,Training program,Neutral,Other,False,Neutral,Other,False,Neutral,Other,False
+test,25,970,model_error,Neutral,Neutral,Other,Negative,Neutral,Other,False,Neutral,Training program,False,Neutral,Other,False
+test,26,1601,model_error,Other,Negative,Other,Training program,Negative,Training program,False,Neutral,Training program,False,Negative,Training program,False
+test,27,2899,model_error,Neutral,Neutral,Lecturer,Negative,Negative,Other,False,Positive,Lecturer,False,Negative,Lecturer,False
+test,28,2447,model_error,Neutral,Neutral,Other,Negative,Neutral,Training program,False,Neutral,Lecturer,False,Neutral,Training program,False
+test,29,3056,model_error,Neutral,Neutral,Training program,Negative,Neutral,Training program,False,Neutral,Training program,False,Neutral,Training program,False
+test,30,788,control,Other,Positive,Other,Other,Positive,Other,False,Neutral,Other,False,Positive,Other,False
+test,31,95,model_error,Other,Negative,Other,Training program,Negative,Training program,False,Negative,Training program,False,Negative,Training program,False
+test,32,625,control,Neutral,Neutral,Lecturer,Neutral,Neutral,Training program,False,Neutral,Lecturer,False,Neutral,Training program,False
+test,33,2817,control,Neutral,Neutral,Training program,Neutral,Neutral,Training program,False,Neutral,Training program,False,Neutral,Training program,False
+test,34,2431,model_error,Other,Neutral,Other,Training program,Neutral,Training program,False,Neutral,Training program,False,Neutral,Training program,False
+test,35,169,model_error,Other,Negative,Other,Training program,Neutral,Training program,False,Neutral,Training program,False,Neutral,Training program,False
+test,36,1427,model_error,Neutral,Neutral,Training program,Negative,Negative,Training program,False,Negative,Training program,False,Negative,Training program,False
+test,37,710,model_error,Other,Negative,Other,Lecturer,Positive,Other,False,Negative,Lecturer,False,Positive,Other,False
+test,38,600,control,Neutral,Neutral,Other,Neutral,Neutral,Other,False,Neutral,Other,False,Neutral,Other,False
+test,39,1175,control,Other,Positive,Other,Other,Positive,Other,False,Positive,Training program,False,Positive,Other,False
+test,40,2517,control,Neutral,Neutral,Training program,Neutral,Neutral,Training program,False,Neutral,Training program,False,Neutral,Facility,False
+test,41,698,model_error,Other,Positive,Other,Lecturer,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,42,931,model_error,Neutral,Neutral,Lecturer,Positive,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,43,2744,model_error,Neutral,Neutral,Lecturer,Positive,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,44,362,model_error,Neutral,Neutral,Lecturer,Positive,Neutral,Lecturer,False,Positive,Lecturer,False,Neutral,Lecturer,False
+test,45,731,model_error,Neutral,Neutral,Other,Negative,Neutral,Other,False,Neutral,Other,False,Neutral,Other,False
+test,46,2938,model_error,Other,Positive,Other,Lecturer,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,47,2447,model_error,Other,Neutral,Other,Lecturer,Neutral,Training program,False,Neutral,Lecturer,False,Neutral,Training program,False
+test,48,2365,model_error,Neutral,Neutral,Lecturer,Positive,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,49,2606,model_error,Neutral,Neutral,Lecturer,Positive,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,50,2247,model_error,Neutral,Neutral,Lecturer,Positive,Positive,Other,False,Positive,Lecturer,False,Positive,Other,False
+test,51,3081,control,Other,Negative,Other,Other,Neutral,Other,False,Negative,Training program,False,Neutral,Other,False
+test,52,1711,control,Neutral,Neutral,Lecturer,Neutral,Neutral,Lecturer,False,Neutral,Lecturer,False,Neutral,Lecturer,False
+test,53,600,control,Other,Neutral,Other,Other,Neutral,Other,False,Neutral,Other,False,Neutral,Other,False
+test,54,3124,model_error,Neutral,Neutral,Other,Negative,Neutral,Other,False,Negative,Training program,False,Neutral,Other,False
+test,55,1768,model_error,Neutral,Neutral,Training program,Negative,Positive,Other,False,Neutral,Training program,False,Positive,Other,False
+test,56,35,model_error,Neutral,Neutral,Training program,Positive,Positive,Training program,False,Positive,Training program,False,Positive,Training program,False
+test,57,1217,model_error,Neutral,Neutral,Training program,Negative,Neutral,Other,False,Neutral,Training program,False,Neutral,Other,False
+test,58,3095,model_error,Other,Neutral,Other,Training program,Neutral,Other,False,Neutral,Other,False,,,False
+test,59,1447,model_error,Neutral,Neutral,Lecturer,Positive,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,60,3046,model_error,Other,Negative,Other,Lecturer,Negative,Lecturer,False,Negative,Lecturer,False,Negative,Lecturer,False
+test,61,2149,control,Neutral,Neutral,Other,Neutral,Neutral,Other,False,Neutral,Other,False,Neutral,Other,False
+test,62,538,control,Neutral,Neutral,Other,Neutral,Neutral,Other,False,Neutral,Other,False,Neutral,Other,False
+test,63,2108,control,Neutral,Neutral,Other,Neutral,Neutral,Other,False,Neutral,Other,False,Neutral,Other,False
+test,64,12,model_error,Other,Positive,Other,Facility,Positive,Other,False,Positive,Lecturer,False,Positive,Facility,False
+test,65,844,control,Neutral,Neutral,Training program,Neutral,Neutral,Other,False,Neutral,Training program,False,Neutral,Other,False
+test,66,1378,model_error,Neutral,Neutral,Training program,Positive,Positive,Training program,False,Positive,Lecturer,False,Positive,Training program,False
+test,67,1400,control,Other,Positive,Other,Other,Positive,Other,False,Positive,Other,False,Positive,Other,False
+test,68,2792,control,Neutral,Neutral,Lecturer,Neutral,Neutral,Other,False,Neutral,Training program,False,Neutral,Other,False
+test,69,970,model_error,Other,Neutral,Other,Training program,Neutral,Other,False,Neutral,Training program,False,Neutral,Other,False
+test,70,1450,model_error,Neutral,Neutral,Training program,Negative,Positive,Training program,False,Neutral,Training program,False,Positive,Training program,False
+test,71,1332,model_error,Other,Positive,Other,Lecturer,Positive,Other,False,Positive,Lecturer,False,Positive,Other,False
+test,72,3096,model_error,Other,Negative,Other,Lecturer,Neutral,Other,False,Negative,Lecturer,False,Neutral,Other,False
+test,73,1956,model_error,Neutral,Neutral,Lecturer,Positive,Neutral,Training program,False,Neutral,Training program,False,Neutral,Training program,False
+test,74,1984,model_error,Other,Negative,Other,Lecturer,Neutral,Training program,False,Neutral,Lecturer,False,Neutral,Training program,False
+test,75,1085,model_error,Neutral,Neutral,Lecturer,Positive,Positive,Other,False,Positive,Lecturer,False,Positive,Other,False
+test,76,1028,control,Other,Neutral,Other,Other,Neutral,Other,False,Neutral,Other,False,Neutral,Other,False
+test,77,482,control,Other,Negative,Other,Other,Negative,Other,False,Negative,Other,False,Negative,Other,False
+test,78,1354,control,Other,Negative,Other,Other,Negative,Other,False,Negative,Other,False,Negative,Other,False
+test,79,852,model_error,Other,Positive,Other,Lecturer,Positive,Other,False,Positive,Lecturer,False,Positive,Other,False
+test,80,1396,control,Neutral,Neutral,Lecturer,Neutral,Neutral,Other,False,Neutral,Lecturer,False,Neutral,Other,False
+test,81,1330,control,Other,Neutral,Other,Other,Negative,Other,False,Neutral,Other,False,Negative,Other,False
+test,82,2178,model_error,Other,Positive,Other,Lecturer,Positive,Other,False,Positive,Lecturer,False,Positive,Other,False
+test,83,153,control,Other,Positive,Other,Other,Positive,Other,False,Positive,Other,False,Positive,Other,False
+test,84,854,control,Other,Positive,Other,Other,Positive,Other,False,Positive,Other,False,Positive,Other,False
+test,85,1287,model_error,Other,Neutral,Other,Training program,Neutral,Other,False,Neutral,Training program,False,Neutral,Other,False
+test,86,1150,model_error,Neutral,Neutral,Lecturer,Positive,Positive,Other,False,Positive,Lecturer,False,Positive,Other,False
+test,87,699,model_error,Neutral,Neutral,Lecturer,Positive,Positive,Other,False,Positive,Lecturer,False,Positive,Other,False
+test,88,458,model_error,Neutral,Neutral,Lecturer,Positive,Positive,Other,False,Neutral,Training program,False,Positive,Other,False
+test,89,2939,control,Neutral,Neutral,Lecturer,Neutral,Neutral,Other,False,Neutral,Other,False,Neutral,Other,False
+test,90,1563,control,Other,Positive,Other,Other,Positive,Other,False,Positive,Other,False,Positive,Other,False
+test,91,2226,model_error,Other,Negative,Other,Lecturer,Positive,Other,False,Positive,Lecturer,False,Positive,Other,False
+test,92,666,control,Other,Negative,Other,Other,Negative,Other,False,Negative,Facility,False,Negative,Other,False
+test,93,2635,control,Neutral,Neutral,Other,Neutral,Neutral,Lecturer,False,Neutral,Other,False,Neutral,Lecturer,False
+test,94,2317,model_error,Neutral,Neutral,Lecturer,Negative,Neutral,Lecturer,False,Positive,Lecturer,False,Neutral,Lecturer,False
+test,95,1951,control,Neutral,Neutral,Lecturer,Neutral,Neutral,Other,False,Neutral,Training program,False,Neutral,Other,False
+test,96,2098,control,Neutral,Neutral,Other,Neutral,Neutral,Other,False,Positive,Other,False,Neutral,Other,False
+test,97,1209,control,Other,Neutral,Other,Other,Neutral,Other,False,Neutral,Other,False,Neutral,Other,False
+test,98,1486,model_error,Neutral,Neutral,Lecturer,Positive,Positive,Other,False,Positive,Lecturer,False,Positive,Other,False
+test,99,3105,model_error,Neutral,Neutral,Training program,Negative,Negative,Other,False,Negative,Other,False,Negative,Other,False
+test,100,806,model_error,Neutral,Neutral,Lecturer,Negative,Negative,Lecturer,False,Negative,Lecturer,False,Negative,Other,False
+test,101,2796,model_error,Neutral,Neutral,Lecturer,Positive,Positive,Other,False,Positive,Other,False,Positive,Other,False
+test,102,1870,model_error,Other,Neutral,Other,Lecturer,Neutral,Lecturer,False,Neutral,Lecturer,False,Neutral,Lecturer,False
+test,103,1858,model_error,Other,Negative,Other,Lecturer,Negative,Other,False,Negative,Training program,False,Negative,Other,False
+test,104,971,model_error,Neutral,Neutral,Lecturer,Positive,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,105,1360,model_error,Other,Positive,Other,Training program,Positive,Other,False,Positive,Training program,False,Positive,Other,False
+test,106,1056,model_error,Neutral,Neutral,Lecturer,Positive,Neutral,Other,False,Neutral,Lecturer,False,Neutral,Other,False
+test,107,944,model_error,Other,Positive,Other,Training program,Positive,Other,False,Positive,Training program,False,Positive,Other,False
+test,108,1849,model_error,Other,Neutral,Other,Training program,Positive,Other,False,Neutral,Other,False,Positive,Other,False
+test,109,2473,model_error,Other,Negative,Other,Lecturer,Neutral,Lecturer,False,Neutral,Other,False,Neutral,Lecturer,False
+test,110,538,control,Other,Neutral,Other,Other,Neutral,Other,False,Neutral,Other,False,Neutral,Other,False
+test,111,1111,model_error,Neutral,Neutral,Lecturer,Negative,Neutral,Lecturer,False,Negative,Lecturer,False,Neutral,Lecturer,False
+test,112,2261,control,Neutral,Neutral,Lecturer,Neutral,Neutral,Lecturer,False,Neutral,Lecturer,False,Neutral,Lecturer,False
+test,113,2108,control,Other,Neutral,Other,Other,Neutral,Other,False,Neutral,Other,False,Neutral,Other,False
+test,114,2285,control,Other,Negative,Other,Other,Negative,Other,False,Negative,Other,False,Negative,Other,False
+test,115,2456,model_error,Neutral,Neutral,Lecturer,Positive,Positive,Lecturer,False,Positive,Training program,False,Positive,Lecturer,False
+test,116,2808,control,Other,Neutral,Other,Other,Positive,Other,False,Positive,Other,False,Positive,Other,False
+test,117,3021,model_error,Neutral,Neutral,Other,Positive,Positive,Other,False,Positive,Lecturer,False,Positive,Other,False
+test,118,2725,model_error,Neutral,Neutral,Lecturer,Positive,Positive,Other,False,Neutral,Training program,False,Positive,Other,False
+test,119,121,model_error,Neutral,Neutral,Training program,Positive,Positive,Training program,False,Positive,Lecturer,False,Positive,Training program,False
+test,120,2073,model_error,Neutral,Neutral,Training program,Negative,Neutral,Training program,False,Neutral,Training program,False,Neutral,Training program,False
+test,121,3124,model_error,Other,Neutral,Other,Lecturer,Neutral,Other,False,Negative,Training program,False,Neutral,Other,False
+test,122,3073,model_error,Other,Positive,Other,Lecturer,Positive,Training program,False,Positive,Lecturer,False,Positive,Training program,False

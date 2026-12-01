@@ -1,0 +1,140 @@
+{
+  "sentiment": {
+    "accuracy": 0.9336702463676564,
+    "precision_macro": 0.8168339323779739,
+    "recall_macro": 0.8918903860168291,
+    "f1_macro": 0.8448560890957495,
+    "precision_weighted": 0.944515135948402,
+    "recall_weighted": 0.9336702463676564,
+    "f1_weighted": 0.9375788203338503,
+    "per_class_report": {
+      "Tiêu cực": {
+        "precision": 0.95,
+        "recall": 0.9432624113475178,
+        "f1-score": 0.9466192170818505,
+        "support": 705.0
+      },
+      "Trung lập": {
+        "precision": 0.5225225225225225,
+        "recall": 0.7945205479452054,
+        "f1-score": 0.6304347826086957,
+        "support": 73.0
+      },
+      "Tích cực": {
+        "precision": 0.977979274611399,
+        "recall": 0.937888198757764,
+        "f1-score": 0.9575142675967026,
+        "support": 805.0
+      },
+      "accuracy": 0.9336702463676564,
+      "macro avg": {
+        "precision": 0.8168339323779739,
+        "recall": 0.8918903860168291,
+        "f1-score": 0.8448560890957495,
+        "support": 1583.0
+      },
+      "weighted avg": {
+        "precision": 0.944515135948402,
+        "recall": 0.9336702463676564,
+        "f1-score": 0.9375788203338503,
+        "support": 1583.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        665,
+        30,
+        10
+      ],
+      [
+        8,
+        58,
+        7
+      ],
+      [
+        27,
+        23,
+        755
+      ]
+    ]
+  },
+  "topic": {
+    "accuracy": 0.8875552747946936,
+    "precision_macro": 0.7895825487242255,
+    "recall_macro": 0.8153896440747511,
+    "f1_macro": 0.8017466991352091,
+    "precision_weighted": 0.8917668544352498,
+    "recall_weighted": 0.8875552747946936,
+    "f1_weighted": 0.8891391893675499,
+    "per_class_report": {
+      "Giảng viên": {
+        "precision": 0.9543828264758497,
+        "recall": 0.9270199826238054,
+        "f1-score": 0.9405024239753196,
+        "support": 1151.0
+      },
+      "Chương trình đào tạo - môn học": {
+        "precision": 0.7331081081081081,
+        "recall": 0.8127340823970037,
+        "f1-score": 0.7708703374777975,
+        "support": 267.0
+      },
+      "Cơ sở vật chất": {
+        "precision": 0.8918918918918919,
+        "recall": 0.9428571428571428,
+        "f1-score": 0.9166666666666666,
+        "support": 70.0
+      },
+      "Khác": {
+        "precision": 0.5789473684210527,
+        "recall": 0.5789473684210527,
+        "f1-score": 0.5789473684210527,
+        "support": 95.0
+      },
+      "accuracy": 0.8875552747946936,
+      "macro avg": {
+        "precision": 0.7895825487242255,
+        "recall": 0.8153896440747511,
+        "f1-score": 0.8017466991352091,
+        "support": 1583.0
+      },
+      "weighted avg": {
+        "precision": 0.8917668544352498,
+        "recall": 0.8875552747946936,
+        "f1-score": 0.8891391893675499,
+        "support": 1583.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        1067,
+        59,
+        4,
+        21
+      ],
+      [
+        29,
+        217,
+        2,
+        19
+      ],
+      [
+        1,
+        3,
+        66,
+        0
+      ],
+      [
+        21,
+        17,
+        2,
+        55
+      ]
+    ]
+  },
+  "tau": {
+    "sentiment": 1.3,
+    "topic": 0.4
+  },
+  "source_run": "multitask__visobert-spm__ce__s42__hw3090"
+}

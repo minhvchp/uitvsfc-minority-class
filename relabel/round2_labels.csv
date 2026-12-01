@@ -1,0 +1,191 @@
+﻿split,row,idx,group,stratum,orig_sentiment,orig_topic,stratum_N_test,stratum_n_sample,stratum_weight_N_over_n,round1_row,model_majority_pred_sentiment,model_majority_pred_topic,A_sentiment,A_topic,A_has_note,B_sentiment,B_topic,B_has_note,C_sentiment,C_topic,C_has_note
+test,1,2188,stratified_random,Neutral x Lecturer,Neutral,Lecturer,74,17.0,4.352941176470588,,Neutral,Lecturer,Neutral,Lecturer,False,Neutral,Lecturer,False,Neutral,Lecturer,False
+test,2,949,stratified_random,Negative x Lecturer,Negative,Lecturer,791,18.0,43.94444444444444,,Negative,Lecturer,Negative,Lecturer,False,Negative,Lecturer,False,Negative,Lecturer,False
+test,3,2166,stratified_random,Negative x Lecturer,Negative,Lecturer,791,18.0,43.94444444444444,,Negative,Lecturer,Negative,Lecturer,False,Negative,Lecturer,False,Negative,Lecturer,False
+test,4,2677,stratified_random,Neutral x Training program,Neutral,Training program,47,18.0,2.611111111111111,,Neutral,Training program,Neutral,Training program,False,Neutral,Training program,False,Neutral,Lecturer,False
+test,5,1856,stratified_random,Positive x Facility,Positive,Facility,5,5.0,1.0,,Positive,Facility,Positive,Facility,False,Positive,Facility,False,Positive,Facility,False
+test,6,214,stratified_random,Positive x Lecturer,Positive,Lecturer,1425,17.0,83.82352941176471,,Negative,Lecturer,Negative,Lecturer,False,Negative,Lecturer,False,Neutral,Lecturer,False
+test,7,2363,stratified_random,Negative x Facility,Negative,Facility,138,17.0,8.117647058823529,,Negative,Facility,Negative,Facility,False,Neutral,Facility,False,Positive,Facility,False
+test,8,2649,stratified_random,Positive x Other,Positive,Other,51,17.0,3.0,,Positive,Lecturer,Positive,Lecturer,False,Positive,Lecturer,False,Neutral,Other,False
+test,9,1096,stratified_random,Negative x Other,Negative,Other,64,17.0,3.764705882352941,,Negative,Other,Negative,Lecturer,False,Negative,Lecturer,False,Negative,Lecturer,False
+test,10,3165,stratified_random,Neutral x Training program,Neutral,Training program,47,18.0,2.611111111111111,,Neutral,Training program,Neutral,Training program,False,Positive,Training program,False,Positive,Training program,False
+test,11,600,repeat_of_round1,Neutral x Other,Neutral,Other,44,,,38+53,Neutral,Other,Neutral,Other,False,Neutral,Other,False,Neutral,Other,False
+test,12,1761,stratified_random,Neutral x Lecturer,Neutral,Lecturer,74,17.0,4.352941176470588,,Neutral,Lecturer,Neutral,Lecturer,False,Positive,Lecturer,False,Positive,Lecturer,True
+test,13,1192,stratified_random,Neutral x Lecturer,Neutral,Lecturer,74,17.0,4.352941176470588,,Neutral,Lecturer,Neutral,Lecturer,False,Neutral,Other,False,Neutral,Other,False
+test,14,1517,stratified_random,Negative x Lecturer,Negative,Lecturer,791,18.0,43.94444444444444,,Negative,Lecturer,Negative,Lecturer,False,Negative,Lecturer,False,Negative,Lecturer,False
+test,15,1672,stratified_random,Neutral x Training program,Neutral,Training program,47,18.0,2.611111111111111,,Neutral,Training program,Neutral,Training program,False,Neutral,Training program,False,Neutral,Training program,False
+test,16,2941,stratified_random,Positive x Lecturer,Positive,Lecturer,1425,17.0,83.82352941176471,,Positive,Lecturer,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,17,880,stratified_random,Neutral x Facility,Neutral,Facility,2,2.0,1.0,,Neutral,Facility,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,18,488,stratified_random,Neutral x Training program,Neutral,Training program,47,18.0,2.611111111111111,,Positive,Training program,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Training program,False
+test,19,2621,stratified_random,Positive x Other,Positive,Other,51,17.0,3.0,,Negative,Lecturer,Neutral,Lecturer,False,Neutral,Training program,False,Negative,Other,False
+test,20,1593,stratified_random,Negative x Lecturer,Negative,Lecturer,791,18.0,43.94444444444444,,Negative,Lecturer,Negative,Lecturer,False,Negative,Lecturer,False,Negative,Lecturer,False
+test,21,1773,stratified_random,Negative x Lecturer,Negative,Lecturer,791,18.0,43.94444444444444,,Negative,Lecturer,Negative,Lecturer,False,Negative,Lecturer,False,Positive,Training program,False
+test,22,2161,stratified_random,Positive x Other,Positive,Other,51,17.0,3.0,,Positive,Training program,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Training program,False
+test,23,2778,stratified_random,Positive x Other,Positive,Other,51,17.0,3.0,,Positive,Lecturer,Positive,Training program,False,Positive,Training program,False,Positive,Other,False
+test,24,596,stratified_random,Neutral x Lecturer,Neutral,Lecturer,74,17.0,4.352941176470588,,Neutral,Lecturer,Neutral,Lecturer,False,Neutral,Lecturer,False,Neutral,Training program,False
+test,25,1807,stratified_random,Negative x Lecturer,Negative,Lecturer,791,18.0,43.94444444444444,,Negative,Lecturer,Negative,Lecturer,False,Negative,Lecturer,False,Negative,Lecturer,False
+test,26,399,stratified_random,Neutral x Training program,Neutral,Training program,47,18.0,2.611111111111111,,Neutral,Training program,Neutral,Training program,False,Positive,Training program,False,Neutral,Other,False
+test,27,1364,stratified_random,Negative x Other,Negative,Other,64,17.0,3.764705882352941,,Negative,Training program,Negative,Training program,False,Negative,Lecturer,False,Negative,Other,False
+test,28,2750,stratified_random,Negative x Facility,Negative,Facility,138,17.0,8.117647058823529,,Negative,Facility,Negative,Facility,False,Neutral,Facility,False,Neutral,Facility,False
+test,29,406,stratified_random,Positive x Lecturer,Positive,Lecturer,1425,17.0,83.82352941176471,,Positive,Lecturer,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,30,1038,stratified_random,Negative x Facility,Negative,Facility,138,17.0,8.117647058823529,,Negative,Facility,Negative,Facility,False,Negative,Facility,False,Negative,Facility,False
+test,31,3046,repeat_of_round1,Negative x Other,Negative,Other,64,,,60,Negative,Lecturer,Negative,Lecturer,False,Negative,Lecturer,False,Negative,Lecturer,False
+test,32,594,stratified_random,Positive x Training program,Positive,Training program,109,17.0,6.411764705882353,,Positive,Training program,Positive,Training program,False,Positive,Training program,False,Positive,Other,False
+test,33,1892,stratified_random,Negative x Other,Negative,Other,64,17.0,3.764705882352941,,Negative,Lecturer,Neutral,Other,False,Neutral,Other,False,Negative,Lecturer,False
+test,34,678,stratified_random,Neutral x Lecturer,Neutral,Lecturer,74,17.0,4.352941176470588,,Neutral,Lecturer,Neutral,Lecturer,False,Neutral,Lecturer,False,Neutral,Lecturer,False
+test,35,1428,stratified_random,Negative x Lecturer,Negative,Lecturer,791,18.0,43.94444444444444,,Negative,Lecturer,Negative,Lecturer,False,Neutral,Lecturer,False,Negative,Lecturer,False
+test,36,486,stratified_random,Positive x Other,Positive,Other,51,17.0,3.0,,Neutral,Lecturer,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,37,282,stratified_random,Negative x Lecturer,Negative,Lecturer,791,18.0,43.94444444444444,,Negative,Lecturer,Negative,Lecturer,False,Negative,Lecturer,False,Negative,Lecturer,False
+test,38,1640,stratified_random,Positive x Lecturer,Positive,Lecturer,1425,17.0,83.82352941176471,,Positive,Lecturer,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,39,97,stratified_random,Positive x Training program,Positive,Training program,109,17.0,6.411764705882353,,Positive,Training program,Positive,Training program,False,Positive,Training program,False,Neutral,Training program,False
+test,40,235,stratified_random,Neutral x Training program,Neutral,Training program,47,18.0,2.611111111111111,,Neutral,Training program,Neutral,Training program,False,Neutral,Training program,False,Neutral,Other,True
+test,41,3039,stratified_random,Negative x Other,Negative,Other,64,17.0,3.764705882352941,,Negative,Lecturer,Negative,Lecturer,False,Negative,Other,False,Negative,Other,False
+test,42,541,stratified_random,Negative x Facility,Negative,Facility,138,17.0,8.117647058823529,,Negative,Facility,Negative,Facility,False,Negative,Facility,False,Negative,Facility,False
+test,43,2524,stratified_random,Positive x Lecturer,Positive,Lecturer,1425,17.0,83.82352941176471,,Positive,Lecturer,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,44,1715,stratified_random,Negative x Training program,Negative,Training program,416,18.0,23.11111111111111,,Negative,Training program,Negative,Lecturer,False,Negative,Training program,False,Negative,Training program,False
+test,45,178,stratified_random,Neutral x Other,Neutral,Other,44,17.0,2.588235294117647,,Neutral,Lecturer,Positive,Lecturer,False,Positive,Lecturer,False,Neutral,Other,False
+test,46,443,stratified_random,Neutral x Training program,Neutral,Training program,47,18.0,2.611111111111111,,Positive,Lecturer,Positive,Training program,False,Positive,Lecturer,False,Positive,Training program,False
+test,47,2334,stratified_random,Negative x Lecturer,Negative,Lecturer,791,18.0,43.94444444444444,,Negative,Lecturer,Neutral,Training program,False,Neutral,Training program,False,Neutral,Lecturer,False
+test,48,1846,stratified_random,Neutral x Lecturer,Neutral,Lecturer,74,17.0,4.352941176470588,,Positive,Lecturer,Neutral,Lecturer,False,Positive,Lecturer,False,Neutral,Lecturer,False
+test,49,1932,stratified_random,Negative x Other,Negative,Other,64,17.0,3.764705882352941,,Negative,Other,Negative,Lecturer,False,Negative,Lecturer,False,Negative,Other,False
+test,50,166,stratified_random,Positive x Training program,Positive,Training program,109,17.0,6.411764705882353,,Positive,Training program,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,51,1360,repeat_of_round1,Positive x Other,Positive,Other,51,,,105,Positive,Training program,Positive,Training program,False,Positive,Training program,False,Positive,Other,False
+test,52,411,stratified_random,Positive x Lecturer,Positive,Lecturer,1425,17.0,83.82352941176471,,Positive,Lecturer,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,53,258,stratified_random,Negative x Lecturer,Negative,Lecturer,791,18.0,43.94444444444444,,Negative,Lecturer,Neutral,Lecturer,False,Neutral,Lecturer,False,Neutral,Other,False
+test,54,1756,stratified_random,Negative x Facility,Negative,Facility,138,17.0,8.117647058823529,,Negative,Facility,Negative,Facility,False,Neutral,Facility,False,Neutral,Facility,False
+test,55,2864,stratified_random,Negative x Other,Negative,Other,64,17.0,3.764705882352941,,Negative,Training program,Neutral,Other,False,Negative,Training program,False,Negative,Other,False
+test,56,478,stratified_random,Positive x Training program,Positive,Training program,109,17.0,6.411764705882353,,Positive,Training program,Neutral,Training program,False,Positive,Training program,False,Neutral,Training program,False
+test,57,1955,stratified_random,Neutral x Lecturer,Neutral,Lecturer,74,17.0,4.352941176470588,,Positive,Lecturer,Neutral,Lecturer,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,58,892,stratified_random,Negative x Facility,Negative,Facility,138,17.0,8.117647058823529,,Negative,Facility,Negative,Facility,False,Negative,Facility,False,Negative,Facility,False
+test,59,1092,stratified_random,Negative x Facility,Negative,Facility,138,17.0,8.117647058823529,,Negative,Facility,Negative,Facility,False,Neutral,Facility,False,Negative,Facility,False
+test,60,2651,stratified_random,Negative x Training program,Negative,Training program,416,18.0,23.11111111111111,,Negative,Lecturer,Negative,Lecturer,False,Negative,Training program,False,Negative,Lecturer,False
+test,61,1920,stratified_random,Negative x Facility,Negative,Facility,138,17.0,8.117647058823529,,Negative,Facility,Negative,Facility,False,Neutral,Facility,False,Negative,Facility,False
+test,62,2944,repeat_of_round1,Negative x Other,Negative,Other,64,,,1,Negative,Lecturer,Negative,Lecturer,False,Negative,Training program,False,Negative,Lecturer,False
+test,63,69,stratified_random,Positive x Training program,Positive,Training program,109,17.0,6.411764705882353,,Negative,Training program,Negative,Training program,False,Positive,Training program,False,Positive,Training program,False
+test,64,2679,stratified_random,Negative x Training program,Negative,Training program,416,18.0,23.11111111111111,,Negative,Training program,Neutral,Training program,False,Neutral,Other,False,Neutral,Other,False
+test,65,2924,stratified_random,Negative x Training program,Negative,Training program,416,18.0,23.11111111111111,,Negative,Training program,Negative,Training program,False,Neutral,Training program,False,Neutral,Training program,False
+test,66,2505,stratified_random,Neutral x Training program,Neutral,Training program,47,18.0,2.611111111111111,,Neutral,Training program,Neutral,Training program,False,Neutral,Training program,False,Neutral,Training program,False
+test,67,2289,stratified_random,Neutral x Other,Neutral,Other,44,17.0,2.588235294117647,,Neutral,Other,Neutral,Other,False,Neutral,Other,False,Neutral,Other,False
+test,68,283,stratified_random,Negative x Training program,Negative,Training program,416,18.0,23.11111111111111,,Negative,Training program,Negative,Training program,False,Neutral,Training program,False,Neutral,Training program,False
+test,69,2316,stratified_random,Positive x Other,Positive,Other,51,17.0,3.0,,Positive,Lecturer,Neutral,Other,False,Neutral,Other,False,Neutral,Other,False
+test,70,368,stratified_random,Negative x Training program,Negative,Training program,416,18.0,23.11111111111111,,Negative,Training program,Negative,Training program,False,Neutral,Training program,False,Positive,Training program,False
+test,71,2350,stratified_random,Neutral x Other,Neutral,Other,44,17.0,2.588235294117647,,Neutral,Other,Positive,Other,False,Positive,Other,False,Positive,Other,False
+test,72,528,stratified_random,Neutral x Lecturer,Neutral,Lecturer,74,17.0,4.352941176470588,,Neutral,Training program,Neutral,Training program,False,Neutral,Lecturer,False,Neutral,Lecturer,False
+test,73,316,stratified_random,Negative x Facility,Negative,Facility,138,17.0,8.117647058823529,,Negative,Facility,Negative,Facility,False,Neutral,Facility,False,Negative,Facility,False
+test,74,1863,stratified_random,Positive x Lecturer,Positive,Lecturer,1425,17.0,83.82352941176471,,Positive,Lecturer,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,75,1130,stratified_random,Neutral x Other,Neutral,Other,44,17.0,2.588235294117647,,Neutral,Other,Positive,Other,False,Neutral,Other,False,Neutral,Other,False
+test,76,704,stratified_random,Negative x Other,Negative,Other,64,17.0,3.764705882352941,,Neutral,Other,Negative,Facility,False,Negative,Facility,False,Neutral,Other,False
+test,77,766,stratified_random,Negative x Facility,Negative,Facility,138,17.0,8.117647058823529,,Negative,Facility,Negative,Facility,False,Neutral,Facility,False,Neutral,Facility,False
+test,78,439,stratified_random,Neutral x Other,Neutral,Other,44,17.0,2.588235294117647,,Neutral,Other,Neutral,Training program,False,Neutral,Other,False,Neutral,Facility,False
+test,79,1421,stratified_random,Neutral x Other,Neutral,Other,44,17.0,2.588235294117647,,Neutral,Other,Neutral,Lecturer,False,Neutral,Other,False,Neutral,Lecturer,False
+test,80,1647,stratified_random,Negative x Lecturer,Negative,Lecturer,791,18.0,43.94444444444444,,Negative,Lecturer,Negative,Lecturer,False,Neutral,Lecturer,False,Negative,Lecturer,False
+test,81,2560,stratified_random,Neutral x Training program,Neutral,Training program,47,18.0,2.611111111111111,,Neutral,Training program,Neutral,Other,False,Neutral,Training program,False,Neutral,Training program,True
+test,82,2053,stratified_random,Negative x Lecturer,Negative,Lecturer,791,18.0,43.94444444444444,,Negative,Lecturer,Negative,Lecturer,False,Negative,Lecturer,False,Negative,Lecturer,False
+test,83,1016,stratified_random,Negative x Training program,Negative,Training program,416,18.0,23.11111111111111,,Negative,Facility,Negative,Facility,False,Neutral,Facility,False,Positive,Training program,False
+test,84,1107,stratified_random,Neutral x Lecturer,Neutral,Lecturer,74,17.0,4.352941176470588,,Positive,Lecturer,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,85,3025,stratified_random,Positive x Training program,Positive,Training program,109,17.0,6.411764705882353,,Positive,Training program,Positive,Training program,False,Positive,Training program,False,Positive,Training program,False
+test,86,1513,stratified_random,Negative x Facility,Negative,Facility,138,17.0,8.117647058823529,,Negative,Facility,Negative,Facility,False,Negative,Facility,False,Negative,Facility,False
+test,87,292,stratified_random,Neutral x Other,Neutral,Other,44,17.0,2.588235294117647,,Negative,Other,Positive,Training program,False,Neutral,Training program,False,Neutral,Training program,False
+test,88,2337,stratified_random,Neutral x Training program,Neutral,Training program,47,18.0,2.611111111111111,,Positive,Lecturer,Positive,Training program,False,Positive,Lecturer,False,Positive,Training program,False
+test,89,2984,stratified_random,Neutral x Other,Neutral,Other,44,17.0,2.588235294117647,,Neutral,Training program,Neutral,Training program,False,Positive,Training program,False,Neutral,Training program,False
+test,90,1605,stratified_random,Positive x Training program,Positive,Training program,109,17.0,6.411764705882353,,Positive,Training program,Positive,Training program,False,Positive,Training program,False,Positive,Training program,False
+test,91,1511,stratified_random,Positive x Other,Positive,Other,51,17.0,3.0,,Neutral,Other,Positive,Other,False,Positive,Other,False,Positive,Other,False
+test,92,138,stratified_random,Negative x Training program,Negative,Training program,416,18.0,23.11111111111111,,Negative,Training program,Neutral,Training program,False,Neutral,Lecturer,False,Neutral,Lecturer,False
+test,93,1956,repeat_of_round1,Neutral x Lecturer,Neutral,Lecturer,74,,,73,Positive,Lecturer,Neutral,Training program,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,94,348,stratified_random,Negative x Lecturer,Negative,Lecturer,791,18.0,43.94444444444444,,Negative,Lecturer,Negative,Lecturer,False,Negative,Lecturer,False,Negative,Lecturer,False
+test,95,1134,stratified_random,Positive x Other,Positive,Other,51,17.0,3.0,,Positive,Other,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Training program,False
+test,96,2795,stratified_random,Neutral x Other,Neutral,Other,44,17.0,2.588235294117647,,Neutral,Other,Neutral,Other,False,Neutral,Other,False,Neutral,Other,False
+test,97,1412,stratified_random,Positive x Lecturer,Positive,Lecturer,1425,17.0,83.82352941176471,,Positive,Lecturer,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,98,2381,stratified_random,Negative x Other,Negative,Other,64,17.0,3.764705882352941,,Negative,Other,Neutral,Lecturer,False,Neutral,Other,False,Positive,Other,False
+test,99,1343,stratified_random,Positive x Other,Positive,Other,51,17.0,3.0,,Positive,Other,Positive,Other,False,Positive,Lecturer,False,Positive,Other,True
+test,100,380,stratified_random,Negative x Facility,Negative,Facility,138,17.0,8.117647058823529,,Negative,Facility,Negative,Facility,False,Negative,Facility,False,Neutral,Facility,False
+test,101,1965,stratified_random,Negative x Lecturer,Negative,Lecturer,791,18.0,43.94444444444444,,Negative,Training program,Negative,Lecturer,False,Neutral,Lecturer,False,Neutral,Training program,False
+test,102,115,stratified_random,Positive x Other,Positive,Other,51,17.0,3.0,,Positive,Lecturer,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Other,False
+test,103,1952,stratified_random,Neutral x Lecturer,Neutral,Lecturer,74,17.0,4.352941176470588,,Negative,Lecturer,Negative,Lecturer,False,Negative,Lecturer,False,Neutral,Lecturer,False
+test,104,259,stratified_random,Positive x Training program,Positive,Training program,109,17.0,6.411764705882353,,Positive,Training program,Positive,Training program,False,Positive,Training program,False,Positive,Training program,False
+test,105,2880,stratified_random,Negative x Lecturer,Negative,Lecturer,791,18.0,43.94444444444444,,Negative,Lecturer,Neutral,Lecturer,False,Neutral,Lecturer,False,Positive,Lecturer,False
+test,106,2076,stratified_random,Positive x Other,Positive,Other,51,17.0,3.0,,Positive,Training program,Positive,Training program,False,Positive,Training program,False,Positive,Training program,False
+test,107,1534,stratified_random,Negative x Other,Negative,Other,64,17.0,3.764705882352941,,Negative,Training program,Negative,Training program,False,Negative,Training program,False,Negative,Training program,False
+test,108,42,stratified_random,Negative x Lecturer,Negative,Lecturer,791,18.0,43.94444444444444,,Negative,Lecturer,Negative,Lecturer,False,Negative,Lecturer,False,Negative,Lecturer,False
+test,109,1612,stratified_random,Neutral x Other,Neutral,Other,44,17.0,2.588235294117647,,Neutral,Other,Neutral,Other,False,Neutral,Other,False,Neutral,Other,False
+test,110,2172,stratified_random,Neutral x Training program,Neutral,Training program,47,18.0,2.611111111111111,,Negative,Lecturer,Neutral,Training program,False,Neutral,Lecturer,False,Neutral,Training program,False
+test,111,2263,stratified_random,Negative x Facility,Negative,Facility,138,17.0,8.117647058823529,,Negative,Facility,Negative,Facility,False,Negative,Facility,False,Neutral,Facility,False
+test,112,31,stratified_random,Positive x Facility,Positive,Facility,5,5.0,1.0,,Positive,Facility,Positive,Facility,False,Positive,Facility,False,Positive,Facility,False
+test,113,1822,stratified_random,Positive x Other,Positive,Other,51,17.0,3.0,,Positive,Other,Positive,Other,False,Positive,Other,False,Positive,Other,False
+test,114,27,stratified_random,Neutral x Lecturer,Neutral,Lecturer,74,17.0,4.352941176470588,,Neutral,Lecturer,Neutral,Lecturer,False,Positive,Lecturer,False,Neutral,Other,False
+test,115,2915,stratified_random,Positive x Lecturer,Positive,Lecturer,1425,17.0,83.82352941176471,,Positive,Lecturer,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,116,1762,stratified_random,Neutral x Other,Neutral,Other,44,17.0,2.588235294117647,,Negative,Other,Neutral,Other,False,Positive,Training program,False,Neutral,Training program,False
+test,117,2230,stratified_random,Negative x Lecturer,Negative,Lecturer,791,18.0,43.94444444444444,,Negative,Lecturer,Negative,Lecturer,False,Negative,Lecturer,False,Neutral,Lecturer,False
+test,118,1835,stratified_random,Positive x Lecturer,Positive,Lecturer,1425,17.0,83.82352941176471,,Positive,Lecturer,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,119,1274,stratified_random,Negative x Other,Negative,Other,64,17.0,3.764705882352941,,Neutral,Other,Negative,Training program,False,Neutral,Other,False,Negative,Other,False
+test,120,1148,stratified_random,Positive x Training program,Positive,Training program,109,17.0,6.411764705882353,,Positive,Training program,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Training program,False
+test,121,48,stratified_random,Positive x Training program,Positive,Training program,109,17.0,6.411764705882353,,Positive,Lecturer,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,122,2883,stratified_random,Neutral x Other,Neutral,Other,44,17.0,2.588235294117647,,Neutral,Other,Positive,Other,False,Positive,Other,False,Positive,Other,False
+test,123,796,stratified_random,Positive x Lecturer,Positive,Lecturer,1425,17.0,83.82352941176471,,Positive,Lecturer,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,124,2783,stratified_random,Negative x Training program,Negative,Training program,416,18.0,23.11111111111111,,Negative,Training program,Negative,Training program,False,Neutral,Training program,False,Positive,Training program,False
+test,125,1370,stratified_random,Positive x Other,Positive,Other,51,17.0,3.0,,Positive,Other,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Other,False
+test,126,2629,stratified_random,Neutral x Training program,Neutral,Training program,47,18.0,2.611111111111111,,Neutral,Other,Neutral,Other,False,Positive,Lecturer,False,Neutral,Other,False
+test,127,2265,stratified_random,Neutral x Lecturer,Neutral,Lecturer,74,17.0,4.352941176470588,,Neutral,Lecturer,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,128,2179,stratified_random,Negative x Other,Negative,Other,64,17.0,3.764705882352941,,Negative,Other,Negative,Other,False,Negative,Other,False,Negative,Other,False
+test,129,3056,repeat_of_round1,Neutral x Training program,Neutral,Training program,47,,,29,Negative,Training program,Neutral,Training program,False,Neutral,Training program,False,Neutral,Training program,False
+test,130,2981,stratified_random,Neutral x Lecturer,Neutral,Lecturer,74,17.0,4.352941176470588,,Negative,Lecturer,Neutral,Lecturer,False,Neutral,Lecturer,False,Neutral,Lecturer,False
+test,131,3078,stratified_random,Neutral x Training program,Neutral,Training program,47,18.0,2.611111111111111,,Positive,Training program,Neutral,Training program,False,Neutral,Training program,False,Neutral,Training program,False
+test,132,2010,stratified_random,Positive x Other,Positive,Other,51,17.0,3.0,,Positive,Lecturer,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,133,2579,stratified_random,Positive x Other,Positive,Other,51,17.0,3.0,,Positive,Other,Positive,Other,False,Positive,Other,False,Positive,Other,False
+test,134,2572,stratified_random,Neutral x Facility,Neutral,Facility,2,2.0,1.0,,Neutral,Facility,Neutral,Training program,False,Neutral,Facility,False,Neutral,Facility,False
+test,135,2790,stratified_random,Negative x Other,Negative,Other,64,17.0,3.764705882352941,,Negative,Other,Negative,Other,False,Negative,Lecturer,False,Negative,Lecturer,False
+test,136,2683,stratified_random,Negative x Training program,Negative,Training program,416,18.0,23.11111111111111,,Positive,Training program,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,137,2868,stratified_random,Positive x Lecturer,Positive,Lecturer,1425,17.0,83.82352941176471,,Positive,Lecturer,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,138,1468,stratified_random,Positive x Other,Positive,Other,51,17.0,3.0,,Positive,Lecturer,Positive,Training program,False,Positive,Training program,False,Positive,Training program,False
+test,139,1114,stratified_random,Neutral x Other,Neutral,Other,44,17.0,2.588235294117647,,Neutral,Other,Neutral,Other,False,Neutral,Other,False,Negative,Other,False
+test,140,383,stratified_random,Negative x Lecturer,Negative,Lecturer,791,18.0,43.94444444444444,,Negative,Lecturer,Negative,Training program,False,Negative,Lecturer,False,Negative,Lecturer,False
+test,141,295,stratified_random,Negative x Facility,Negative,Facility,138,17.0,8.117647058823529,,Negative,Facility,Negative,Facility,False,Negative,Facility,False,Negative,Facility,False
+test,142,1505,stratified_random,Neutral x Lecturer,Neutral,Lecturer,74,17.0,4.352941176470588,,Neutral,Lecturer,Neutral,Lecturer,False,Positive,Lecturer,False,Neutral,Lecturer,False
+test,143,3044,stratified_random,Neutral x Lecturer,Neutral,Lecturer,74,17.0,4.352941176470588,,Neutral,Lecturer,Neutral,Lecturer,False,Neutral,Lecturer,False,Neutral,Lecturer,False
+test,144,3000,stratified_random,Negative x Training program,Negative,Training program,416,18.0,23.11111111111111,,Negative,Training program,Negative,Training program,False,Negative,Training program,False,Neutral,Training program,False
+test,145,845,stratified_random,Neutral x Training program,Neutral,Training program,47,18.0,2.611111111111111,,Positive,Lecturer,Neutral,Lecturer,False,Neutral,Lecturer,False,Positive,Lecturer,False
+test,146,871,stratified_random,Positive x Facility,Positive,Facility,5,5.0,1.0,,Negative,Lecturer,Neutral,Training program,False,Neutral,Lecturer,False,Neutral,Training program,False
+test,147,1751,stratified_random,Negative x Facility,Negative,Facility,138,17.0,8.117647058823529,,Negative,Facility,Negative,Facility,False,Neutral,Facility,False,Neutral,Facility,False
+test,148,1221,stratified_random,Neutral x Training program,Neutral,Training program,47,18.0,2.611111111111111,,Neutral,Training program,Neutral,Other,False,Positive,Training program,False,Positive,Lecturer,False
+test,149,805,stratified_random,Neutral x Other,Neutral,Other,44,17.0,2.588235294117647,,Neutral,Other,Neutral,Lecturer,False,Neutral,Other,False,Positive,Lecturer,False
+test,150,2158,stratified_random,Negative x Other,Negative,Other,64,17.0,3.764705882352941,,Neutral,Other,Neutral,Other,False,Neutral,Training program,False,Neutral,Other,False
+test,151,2834,stratified_random,Negative x Other,Negative,Other,64,17.0,3.764705882352941,,Negative,Other,Neutral,Lecturer,False,Negative,Lecturer,False,Neutral,Other,False
+test,152,1693,stratified_random,Neutral x Training program,Neutral,Training program,47,18.0,2.611111111111111,,Positive,Lecturer,Neutral,Lecturer,False,Neutral,Lecturer,False,Neutral,Lecturer,False
+test,153,1970,stratified_random,Neutral x Other,Neutral,Other,44,17.0,2.588235294117647,,Neutral,Training program,Neutral,Training program,False,Positive,Lecturer,False,Positive,Training program,False
+test,154,2921,stratified_random,Positive x Training program,Positive,Training program,109,17.0,6.411764705882353,,Positive,Lecturer,Neutral,Lecturer,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,155,1116,stratified_random,Negative x Training program,Negative,Training program,416,18.0,23.11111111111111,,Negative,Training program,Neutral,Training program,False,Neutral,Training program,False,Positive,Training program,False
+test,156,1382,repeat_of_round1,Neutral x Training program,Neutral,Training program,47,,,21,Neutral,Training program,Neutral,Other,False,Positive,Training program,False,Positive,Facility,False
+test,157,914,stratified_random,Negative x Facility,Negative,Facility,138,17.0,8.117647058823529,,Negative,Facility,Negative,Facility,False,Negative,Facility,False,Negative,Facility,False
+test,158,41,stratified_random,Neutral x Other,Neutral,Other,44,17.0,2.588235294117647,,Neutral,Other,Positive,Other,False,Positive,Other,False,Positive,Other,False
+test,159,1803,stratified_random,Positive x Lecturer,Positive,Lecturer,1425,17.0,83.82352941176471,,Positive,Lecturer,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,160,2725,repeat_of_round1,Neutral x Lecturer,Neutral,Lecturer,74,,,118,Positive,Lecturer,Positive,Training program,False,Neutral,Training program,False,Positive,Other,False
+test,161,540,stratified_random,Neutral x Lecturer,Neutral,Lecturer,74,17.0,4.352941176470588,,Neutral,Other,Neutral,Lecturer,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,162,2254,stratified_random,Positive x Lecturer,Positive,Lecturer,1425,17.0,83.82352941176471,,Positive,Other,Positive,Other,False,Positive,Other,False,Positive,Other,False
+test,163,866,stratified_random,Positive x Facility,Positive,Facility,5,5.0,1.0,,Positive,Training program,Positive,Training program,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,164,663,stratified_random,Negative x Facility,Negative,Facility,138,17.0,8.117647058823529,,Negative,Facility,Negative,Facility,False,Negative,Facility,False,Negative,Facility,False
+test,165,53,stratified_random,Neutral x Training program,Neutral,Training program,47,18.0,2.611111111111111,,Positive,Other,Neutral,Training program,False,Neutral,Training program,False,Positive,Lecturer,False
+test,166,231,stratified_random,Negative x Training program,Negative,Training program,416,18.0,23.11111111111111,,Negative,Training program,Negative,Training program,False,Negative,Lecturer,False,Negative,Training program,False
+test,167,710,repeat_of_round1,Negative x Other,Negative,Other,64,,,37,Negative,Lecturer,Neutral,Other,False,Neutral,Lecturer,False,Positive,Other,False
+test,168,1006,stratified_random,Positive x Other,Positive,Other,51,17.0,3.0,,Positive,Training program,Positive,Training program,False,Positive,Training program,False,Positive,Training program,False
+test,169,2410,stratified_random,Negative x Training program,Negative,Training program,416,18.0,23.11111111111111,,Negative,Training program,Negative,Training program,False,Negative,Training program,False,Negative,Training program,False
+test,170,2059,stratified_random,Negative x Training program,Negative,Training program,416,18.0,23.11111111111111,,Negative,Training program,Negative,Training program,False,Negative,Lecturer,False,Neutral,Lecturer,False
+test,171,492,stratified_random,Positive x Lecturer,Positive,Lecturer,1425,17.0,83.82352941176471,,Positive,Lecturer,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,172,1055,stratified_random,Positive x Facility,Positive,Facility,5,5.0,1.0,,Positive,Lecturer,Positive,Training program,False,Positive,Lecturer,False,Positive,Other,False
+test,173,1924,stratified_random,Positive x Training program,Positive,Training program,109,17.0,6.411764705882353,,Positive,Training program,Positive,Training program,False,Positive,Training program,False,Positive,Training program,False
+test,174,2667,stratified_random,Negative x Training program,Negative,Training program,416,18.0,23.11111111111111,,Negative,Training program,Negative,Training program,False,Negative,Training program,False,Negative,Training program,False
+test,175,1408,stratified_random,Positive x Training program,Positive,Training program,109,17.0,6.411764705882353,,Positive,Training program,Positive,Training program,False,Positive,Lecturer,False,Neutral,Training program,False
+test,176,2540,stratified_random,Negative x Training program,Negative,Training program,416,18.0,23.11111111111111,,Negative,Lecturer,Negative,Lecturer,False,Negative,Lecturer,False,Negative,Training program,False
+test,177,396,stratified_random,Positive x Training program,Positive,Training program,109,17.0,6.411764705882353,,Positive,Training program,Positive,Training program,False,Positive,Training program,False,Positive,Training program,False
+test,178,2574,stratified_random,Neutral x Lecturer,Neutral,Lecturer,74,17.0,4.352941176470588,,Neutral,Lecturer,Neutral,Lecturer,False,Positive,Lecturer,False,Neutral,Lecturer,False
+test,179,1033,stratified_random,Positive x Training program,Positive,Training program,109,17.0,6.411764705882353,,Positive,Lecturer,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,180,212,stratified_random,Positive x Lecturer,Positive,Lecturer,1425,17.0,83.82352941176471,,Positive,Lecturer,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,181,2135,stratified_random,Neutral x Other,Neutral,Other,44,17.0,2.588235294117647,,Negative,Other,Neutral,Other,False,Neutral,Other,False,Neutral,Other,False
+test,182,2272,stratified_random,Positive x Training program,Positive,Training program,109,17.0,6.411764705882353,,Positive,Lecturer,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,183,2712,stratified_random,Negative x Other,Negative,Other,64,17.0,3.764705882352941,,Negative,Lecturer,Negative,Training program,False,Negative,Lecturer,False,Negative,Other,False
+test,184,95,repeat_of_round1,Negative x Other,Negative,Other,64,,,31,Negative,Training program,Negative,Training program,False,Negative,Training program,False,Negative,Training program,False
+test,185,3107,stratified_random,Negative x Other,Negative,Other,64,17.0,3.764705882352941,,Negative,Training program,Negative,Lecturer,False,Negative,Lecturer,False,Negative,Training program,False
+test,186,1452,stratified_random,Positive x Training program,Positive,Training program,109,17.0,6.411764705882353,,Positive,Training program,Positive,Training program,False,Positive,Training program,False,Positive,Training program,False
+test,187,2402,stratified_random,Positive x Lecturer,Positive,Lecturer,1425,17.0,83.82352941176471,,Positive,Lecturer,Positive,Lecturer,False,Positive,Lecturer,False,Positive,Lecturer,False
+test,188,453,stratified_random,Neutral x Training program,Neutral,Training program,47,18.0,2.611111111111111,,Positive,Training program,Positive,Training program,False,Positive,Training program,False,Positive,Training program,False
+test,189,1588,stratified_random,Negative x Other,Negative,Other,64,17.0,3.764705882352941,,Negative,Other,Negative,Other,False,Negative,Other,False,Negative,Other,False
+test,190,2674,stratified_random,Negative x Training program,Negative,Training program,416,18.0,23.11111111111111,,Negative,Training program,Negative,Training program,False,Neutral,Lecturer,False,Negative,Training program,False

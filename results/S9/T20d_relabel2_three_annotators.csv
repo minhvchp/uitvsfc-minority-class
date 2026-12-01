@@ -1,0 +1,24 @@
+﻿part,scope,task,metric,class,value,n,raw_agree_pct,note,confirm_pct_unweighted,no_majority_pct_weighted,majority_differs_pct_weighted,expected,status
+"A. Fleiss κ (A, B, C)",ngẫu nhiên (180),sentiment,fleiss_kappa,,0.6456877427955466,180,,,,,,0.646,OK
+"A. Fleiss κ (A, B, C)",toàn phiếu (190),sentiment,fleiss_kappa,,0.6433873995013586,190,,,,,,,(thông tin)
+B. Cohen κ từng cặp,ngẫu nhiên (180),sentiment,kappa_C-A,,0.6327893175074184,180,75.55555555555556,,,,,,(thông tin)
+B. Cohen κ từng cặp,ngẫu nhiên (180),sentiment,kappa_C-B,,0.6324088145896656,180,76.11111111111111,,,,,,(thông tin)
+B. Cohen κ từng cặp,ngẫu nhiên (180),sentiment,kappa_A-B,,0.6743063932448734,180,78.33333333333333,tham khảo (phân tích chính A + B),,,,,(thông tin)
+"C. xác nhận nhãn gốc theo lớp gốc (đa số 2/3, trọng số tầng)",ngẫu nhiên (180),sentiment,confirm_pct,Tiêu cực,68.81299953148992,70,,,68.57142857142857,5.496875826270893,25.69012464223921,68.8,OK
+"C. xác nhận nhãn gốc theo lớp gốc (đa số 2/3, trọng số tầng)",ngẫu nhiên (180),sentiment,confirm_pct,Trung lập,66.63144299636022,54,,,66.66666666666666,0.0,33.36855700363978,66.6,OK
+"C. xác nhận nhãn gốc theo lớp gốc (đa số 2/3, trọng số tầng)",ngẫu nhiên (180),sentiment,confirm_pct,Tích cực,93.88457269700334,56,,,91.07142857142857,0.0,6.115427302996671,93.9,OK
+"D. toàn test, trọng số tầng (đối chiếu A + B ở relabel2_analysis.csv)",ngẫu nhiên (180),sentiment,đa số = nhãn gốc (%),,81.28914652826808,180,,,,,,,(thông tin)
+"D. toàn test, trọng số tầng (đối chiếu A + B ở relabel2_analysis.csv)",ngẫu nhiên (180),sentiment,đa số khác nhãn gốc (%),,16.26451802030562,180,,,,,,,(thông tin)
+"D. toàn test, trọng số tầng (đối chiếu A + B ở relabel2_analysis.csv)",ngẫu nhiên (180),sentiment,không có đa số (%),,2.446335451426306,180,,,,,,,(thông tin)
+"A. Fleiss κ (A, B, C)",ngẫu nhiên (180),topic,fleiss_kappa,,0.6458347825222843,180,,,,,,0.646,OK
+"A. Fleiss κ (A, B, C)",toàn phiếu (190),topic,fleiss_kappa,,0.6327482781604088,190,,,,,,,(thông tin)
+B. Cohen κ từng cặp,ngẫu nhiên (180),topic,kappa_C-A,,0.6217494089834515,180,73.33333333333333,,,,,,(thông tin)
+B. Cohen κ từng cặp,ngẫu nhiên (180),topic,kappa_C-B,,0.6187282114646309,180,73.33333333333333,,,,,,(thông tin)
+B. Cohen κ từng cặp,ngẫu nhiên (180),topic,kappa_A-B,,0.7032695301767562,180,80.0,tham khảo (phân tích chính A + B),,,,,(thông tin)
+"C. xác nhận nhãn gốc theo lớp gốc (đa số 2/3, trọng số tầng)",ngẫu nhiên (180),topic,confirm_pct,Giảng viên,94.23052772783055,52,,,94.23076923076923,0.0,5.769472272169421,94.2,OK
+"C. xác nhận nhãn gốc theo lớp gốc (đa số 2/3, trọng số tầng)",ngẫu nhiên (180),topic,confirm_pct,Chương trình đào tạo - môn học,62.70910462086934,53,,,66.0377358490566,0.4564879564879566,36.83440742264273,,(thông tin)
+"C. xác nhận nhãn gốc theo lớp gốc (đa số 2/3, trọng số tầng)",ngẫu nhiên (180),topic,confirm_pct,Cơ sở vật chất,97.24137931034483,24,,,83.33333333333334,0.6896551724137931,2.0689655172413794,,(thông tin)
+"C. xác nhận nhãn gốc theo lớp gốc (đa số 2/3, trọng số tầng)",ngẫu nhiên (180),topic,confirm_pct,Khác,43.026267110617844,51,,,43.13725490196079,8.250092489826121,48.723640399556054,43.0,OK
+"D. toàn test, trọng số tầng (đối chiếu A + B ở relabel2_analysis.csv)",ngẫu nhiên (180),topic,đa số = nhãn gốc (%),,86.10192445055512,180,,,,,,,(thông tin)
+"D. toàn test, trọng số tầng (đối chiếu A + B ở relabel2_analysis.csv)",ngẫu nhiên (180),topic,đa số khác nhãn gốc (%),,13.369687736117822,180,,,,,,,(thông tin)
+"D. toàn test, trọng số tầng (đối chiếu A + B ở relabel2_analysis.csv)",ngẫu nhiên (180),topic,không có đa số (%),,0.5283878133270575,180,,,,,,,(thông tin)

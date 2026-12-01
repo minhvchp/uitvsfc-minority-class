@@ -1,0 +1,212 @@
+﻿[17:17:14] diagnose_tokenizers - INFO - [visobert] use_segmentation=False -> cột văn bản 'norm_sentence' (đúng như 04_train_model.py dùng khi huấn luyện).
+[17:17:14] diagnose_tokenizers - INFO - Đang nạp tokenizer visobert (uitnlp/visobert)...
+[17:17:19] diagnose_tokenizers - INFO - [xlmr] use_segmentation=False -> cột văn bản 'norm_sentence' (đúng như 04_train_model.py dùng khi huấn luyện).
+[17:17:19] diagnose_tokenizers - INFO - Đang nạp tokenizer xlmr (FacebookAI/xlm-roberta-base)...
+
+==============================================================================
+KẾT QUẢ CHẨN ĐOÁN TOKENIZER (tập TRAIN, n=11426 câu)
+==============================================================================
+
+--- visobert (uitnlp/visobert) ---
+  Cột văn bản dùng: norm_sentence
+  unk_token: '<unk>' (id=3)
+  Tổng số token trên toàn bộ train: 276,085
+  Số token <unk>: 0
+  Tỷ lệ token <unk>: 0.0000%
+  Số token trung bình / câu: 24.16
+
+--- xlmr (FacebookAI/xlm-roberta-base) ---
+  Cột văn bản dùng: norm_sentence
+  unk_token: '<unk>' (id=3)
+  Tổng số token trên toàn bộ train: 185,944
+  Số token <unk>: 0
+  Tỷ lệ token <unk>: 0.0000%
+  Số token trung bình / câu: 16.27
+
+==============================================================================
+SO SÁNH TRỰC TIẾP
+==============================================================================
+   model  unk_ratio_pct  avg_tokens_per_sentence  n_tokens_total  n_unk_total
+visobert            0.0                    24.16          276085            0
+    xlmr            0.0                    16.27          185944            0
+
+==============================================================================
+5 CÂU MẪU ĐÃ TOKENIZE (cùng 5 câu cho cả 2 mô hình, chọn ngẫu nhiên seed=12345)
+==============================================================================
+
+    [... dòng có câu văn UIT-VSFC đã được lược ...]
+
+    [... dòng có câu văn UIT-VSFC đã được lược ...]
+
+    [... dòng có câu văn UIT-VSFC đã được lược ...]
+
+    [... dòng có câu văn UIT-VSFC đã được lược ...]
+
+    [... dòng có câu văn UIT-VSFC đã được lược ...]
+
+==============================================================================
+(1) SỐ CÂU THAY ĐỔI KHI CHUẨN HOÁ UNICODE (cột norm_sentence, train, n=11426)
+==============================================================================
+  Số câu thay đổi khi chuẩn hoá về NFC: 0/11426 (0.00%)
+  Số câu thay đổi khi chuẩn hoá về NFD: 11411/11426 (99.87%)
+  => norm_sentence hiện đang ở dạng NFC sẵn (0 câu đổi khi ép NFC; mọi câu có dấu đổi khi ép NFD).
+    [... dòng có câu văn UIT-VSFC đã được lược ...]
+
+==============================================================================
+(2) TOKENIZE TỪ MẪU Ở DẠNG NFC vs NFD (ViSoBERT, PhoBERT-v2, XLM-R)
+==============================================================================
+
+Từ mẫu: 'giảng viên'
+  NFC (10 ký tự, mã: ['0x67', '0x69', '0x1ea3', '0x6e', '0x67', '0x20', '0x76', '0x69', '0xea', '0x6e'])
+  NFD (12 ký tự, mã: ['0x67', '0x69', '0x61', '0x309', '0x6e', '0x67', '0x20', '0x76', '0x69', '0x65', '0x302', '0x6e'])
+  [ViSoBERT]
+    NFC -> ['▁gi', 'ảng', '▁v', 'iên']
+    NFD -> ['▁gi', 'ảng', '▁v', 'iên']
+    (GIỐNG NHAU)
+  [PhoBERT-v2]
+    NFC -> ['giảng', 'viên']
+    NFD -> ['gia@@', '̉@@', 'ng', 'vie@@', '̂@@', 'n']
+    (**KHÁC NHAU**)
+  [XLM-R]
+    NFC -> ['▁giảng', '▁viên']
+    NFD -> ['▁giảng', '▁viên']
+    (GIỐNG NHAU)
+
+==============================================================================
+(3) SỐ TOKEN TRUNG BÌNH/CÂU CỦA ViSoBERT THEO DẠNG CHUẨN HOÁ (toàn bộ train)
+==============================================================================
+  Nguyên trạng (norm_sentence hiện có): 24.16 token/câu
+  Sau khi ép NFC:                       24.16 token/câu
+  Sau khi ép NFD:                       24.40 token/câu
+  (so sánh: XLM-R nguyên trạng = 16.27 token/câu)
+
+==============================================================================
+(4) NORMALIZER CỦA TOKENIZER + MODEL CARD uitnlp/visobert
+==============================================================================
+
+--- Bộ chuẩn hoá Unicode (normalizer) của tokenizer ViSoBERT ---
+  is_fast: True
+  backend_tokenizer.normalizer: Precompiled(precompiled_charsmap="ALQCAACEAAAAAACAAQAAgMz8AgC4BQAAjSIAgMzkAgC4PQAAgSIAgMzsAgC4BQAAkSIAgMw8AADNvAAAngkAgKEJAICkCQCAgx0A...")
+    chi tiết: {}
+
+--- Bộ chuẩn hoá Unicode (normalizer) của tokenizer XLM-R ---
+  is_fast: True
+  backend_tokenizer.normalizer: Precompiled(precompiled_charsmap="ALQCAACEAAAAAACAAQAAgMz8AgC4BQAAhyIAgMzkAgC4PQAAeyIAgMzsAgC4BQAAiyIAgMw8AADNvAAAmwkAgJ4JAIChCQCAgx0A...")
+    chi tiết: {}
+
+--- Bộ chuẩn hoá Unicode (normalizer) của tokenizer PhoBERT-v2 ---
+  is_fast: False
+  Tokenizer chậm (không phải fast/Rust) - không có backend_tokenizer.normalizer để kiểm tra trực tiếp; xem class tokenizer: PhobertTokenizer
+
+  (Model card uitnlp/visobert: xem riêng qua WebFetch - không gọi mạng trong script này.)
+
+==============================================================================
+(5) ViSoBERT: BẢN SLOW (use_fast=False) so với BẢN FAST
+==============================================================================
+  slow.is_fast=True, class=XLMRobertaTokenizer | fast.is_fast=True, class=XLMRobertaTokenizer
+
+  'giảng viên':
+    [... dòng có câu văn UIT-VSFC đã được lược ...]
+    (GIỐNG NHAU)
+
+  5 câu mẫu (cùng 5 câu đã dùng ở trên, idx=[6483, 10808, 9053, 6125, 8007]):
+
+    [... dòng có câu văn UIT-VSFC đã được lược ...]
+    (GIỐNG NHAU)
+
+    [... dòng có câu văn UIT-VSFC đã được lược ...]
+    (GIỐNG NHAU)
+
+    [... dòng có câu văn UIT-VSFC đã được lược ...]
+    (GIỐNG NHAU)
+
+    [... dòng có câu văn UIT-VSFC đã được lược ...]
+    (GIỐNG NHAU)
+
+    [... dòng có câu văn UIT-VSFC đã được lược ...]
+    (GIỐNG NHAU)
+
+  Tổng kết: 5/5 câu mẫu cho kết quả giống hệt nhau giữa slow và fast.
+
+==============================================================================
+(6) KIỂM TRA TỪ VỰNG ViSoBERT + KÍCH THƯỚC TỪ VỰNG
+==============================================================================
+  Kích thước từ vựng ViSoBERT: 15,002 (vocab_size=15,002)
+  Kích thước từ vựng XLM-R:    250,002 (vocab_size=250,002)
+  Chênh lệch: ViSoBERT nhỏ hơn XLM-R 235,000 token (94.0% nhỏ hơn)
+
+  unk_token_id của ViSoBERT = 3
+  '▁viên' -> id=586 (CÓ trong từ vựng)
+  '▁giảng' -> id=2078 (CÓ trong từ vựng)
+  '▁sinh' -> id=486 (CÓ trong từ vựng)
+  '▁thầy' -> id=597 (CÓ trong từ vựng)
+
+==============================================================================
+(7) SỐ TOKEN TRUNG BÌNH/CÂU CỦA ViSoBERT BẢN SLOW (toàn bộ train, n=11426)
+==============================================================================
+  ViSoBERT bản SLOW:  24.16 token/câu (tổng 276,085 token)
+  ViSoBERT bản FAST:  24.16 token/câu (tổng 276,085 token)
+  XLM-R (fast):       16.27 token/câu
+  Chênh lệch slow-fast của ViSoBERT: +0.0000 token/câu
+
+==============================================================================
+(8) SENTENCEPIECE GỐC - ViSoBERT (tải trực tiếp qua huggingface_hub)
+==============================================================================
+  File trong repo: ['.gitattributes', 'README.md', 'config.json', 'pytorch_model.bin', 'sentencepiece.bpe.model']
+  File .model dùng: sentencepiece.bpe.model
+  trainer_spec.model_type: BPE
+  Kích thước từ vựng (sp.get_piece_size()): 15,000
+
+  'giảng viên':
+    SentencePiece gốc -> ['▁giảng', '▁viên']
+    transformers      -> ['▁gi', 'ảng', '▁v', 'iên']
+    (**KHÁC NHAU**)
+
+  5 câu mẫu:
+
+    [... dòng có câu văn UIT-VSFC đã được lược ...]
+    SentencePiece gốc -> ['▁gần', '▁gũi', '▁,', '▁nhiệt', '▁tình', '▁.']
+    transformers      -> ['▁g', 'ần', '▁g', 'ũi', '▁,', '▁nh', 'iệt', '▁t', 'ình', '▁.']
+    (**KHÁC NHAU**)
+
+    [... dòng có câu văn UIT-VSFC đã được lược ...]
+    SentencePiece gốc -> ['▁giảng', '▁viên', '▁cho', '▁làm', '▁nhiều', '▁bài', '▁tập', '▁liên', '▁quan', '▁đến', '▁bài', '▁học', '▁.']
+    transformers      -> ['▁gi', 'ảng', '▁v', 'iên', '▁cho', '▁làm', '▁nh', 'iều', '▁b', 'ài', '▁t', 'ập', '▁l', 'iên', '▁qu', 'an', '▁đ', 'ến', '▁b', 'ài', '▁h', 'ọc', '▁.']
+    (**KHÁC NHAU**)
+
+    [... dòng có câu văn UIT-VSFC đã được lược ...]
+    SentencePiece gốc -> ['▁giảng', '▁viên', '▁dạy', '▁dễ', '▁hiểu', '▁,', '▁bài', '▁tập', '▁hay', '▁,', '▁tận', '▁tình', '▁.']
+    transformers      -> ['▁gi', 'ảng', '▁v', 'iên', '▁d', 'ạy', '▁dễ', '▁h', 'iểu', '▁,', '▁b', 'ài', '▁t', 'ập', '▁h', 'ay', '▁,', '▁t', 'ận', '▁t', 'ình', '▁.']
+    (**KHÁC NHAU**)
+
+    [... dòng có câu văn UIT-VSFC đã được lược ...]
+    SentencePiece gốc -> ['▁cô', '▁chỉ', '▁cho', '▁bài', '▁tập', '▁về', '▁nhà', '▁kêu', '▁làm', '▁và', '▁nộp', '▁,', '▁không', '▁giải', '▁thích', '▁gì', '▁thêm', '▁.']
+    transformers      -> ['▁cô', '▁chỉ', '▁cho', '▁b', 'ài', '▁t', 'ập', '▁về', '▁nhà', '▁k', 'êu', '▁làm', '▁và', '▁n', 'ộp', '▁,', '▁kh', 'ông', '▁gi', 'ải', '▁th', 'ích', '▁gì', '▁th', 'êm', '▁.']
+    (**KHÁC NHAU**)
+
+    [... dòng có câu văn UIT-VSFC đã được lược ...]
+    SentencePiece gốc -> ['▁đầy', '▁đủ', '▁và', '▁nhiều', '▁ví', '▁dụ', '▁.']
+    transformers      -> ['▁đ', 'ầy', '▁đủ', '▁và', '▁nh', 'iều', '▁ví', '▁dụ', '▁.']
+    (**KHÁC NHAU**)
+
+  Tổng kết: 0/5 câu mẫu khớp giữa SentencePiece gốc và transformers.
+
+  Token TB/câu qua SentencePiece GỐC (toàn bộ train, n=11426): 14.48 (so với transformers fast: 24.16)
+
+==============================================================================
+(8b) SENTENCEPIECE GỐC - XLM-R (đối chứng)
+==============================================================================
+  File trong repo: ['.gitattributes', 'README.md', 'config.json', 'flax_model.msgpack', 'model.onnx', 'model.safetensors', 'pytorch_model.bin', 'sentencepiece.bpe.model', 'tf_model.h5', 'tokenizer.json', 'tokenizer_config.json']
+  File .model dùng: sentencepiece.bpe.model
+  trainer_spec.model_type: UNIGRAM
+  Kích thước từ vựng (sp.get_piece_size()): 250,000
+
+  'giảng viên':
+    SentencePiece gốc -> ['▁giảng', '▁viên']
+    transformers      -> ['▁giảng', '▁viên']
+    (GIỐNG NHAU)
+
+  Token TB/câu qua SentencePiece GỐC XLM-R (toàn bộ train, n=11426): 16.27 (so với transformers fast: 16.27)
+
+  SO SÁNH model_type: ViSoBERT=BPE vs XLM-R=UNIGRAM
+  SO SÁNH vocab_size (sentencepiece gốc): ViSoBERT=15,000 vs XLM-R=250,000
